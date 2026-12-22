@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="206" viewBox="0 0 680 206" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(0,0,0,.28)" stroke-width="1.6"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="36" width="300" height="150" fill="#fff"/>
+<line x1="20" y1="36" x2="20" y2="186" stroke="#e7e4de"/>
+<line x1="50" y1="36" x2="50" y2="186" stroke="#e7e4de"/>
+<line x1="80" y1="36" x2="80" y2="186" stroke="#e7e4de"/>
+<line x1="110" y1="36" x2="110" y2="186" stroke="#e7e4de"/>
+<line x1="140" y1="36" x2="140" y2="186" stroke="#e7e4de"/>
+<line x1="170" y1="36" x2="170" y2="186" stroke="#e7e4de"/>
+<line x1="200" y1="36" x2="200" y2="186" stroke="#e7e4de"/>
+<line x1="230" y1="36" x2="230" y2="186" stroke="#e7e4de"/>
+<line x1="260" y1="36" x2="260" y2="186" stroke="#e7e4de"/>
+<line x1="290" y1="36" x2="290" y2="186" stroke="#e7e4de"/>
+<line x1="320" y1="36" x2="320" y2="186" stroke="#e7e4de"/>
+<line x1="20" y1="36" x2="320" y2="36" stroke="#e7e4de"/>
+<line x1="20" y1="66" x2="320" y2="66" stroke="#e7e4de"/>
+<line x1="20" y1="96" x2="320" y2="96" stroke="#e7e4de"/>
+<line x1="20" y1="126" x2="320" y2="126" stroke="#e7e4de"/>
+<line x1="20" y1="156" x2="320" y2="156" stroke="#e7e4de"/>
+<line x1="20" y1="186" x2="320" y2="186" stroke="#e7e4de"/>
+<rect x="200" y="36" width="30" height="30" fill="#fe4f75"/>
+<rect x="200" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="230" y="36" width="30" height="30" fill="#fe4f75"/>
+<rect x="230" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="230" y="66" width="30" height="30" fill="#fe4f75"/>
+<rect x="230" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="230" y="96" width="30" height="30" fill="#fe4f75"/>
+<rect x="230" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="260" y="66" width="30" height="30" fill="#fe4f75"/>
+<rect x="260" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="20" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="20" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="50" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="50" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="80" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="80" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="110" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="110" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="140" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="140" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="260" y="36" width="30" height="30" fill="#8a80a0"/>
+<rect x="260" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="260" y="96" width="30" height="30" fill="#8a80a0"/>
+<rect x="260" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="290" y="36" width="30" height="30" fill="#8a80a0"/>
+<rect x="290" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="290" y="66" width="30" height="30" fill="#8a80a0"/>
+<rect x="290" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="290" y="96" width="30" height="30" fill="#8a80a0"/>
+<rect x="290" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="50" y="96" width="30" height="30" fill="#c9ccff"/>
+<rect x="50" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="50" y="126" width="30" height="30" fill="#c9ccff"/>
+<rect x="50" y="126" width="30" height="30" fill="url(#hatch)"/>
+<rect x="80" y="96" width="30" height="30" fill="#c9ccff"/>
+<rect x="80" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="110" y="66" width="30" height="30" fill="#c9ccff"/>
+<rect x="110" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="110" y="96" width="30" height="30" fill="#c9ccff"/>
+<rect x="110" y="96" width="30" height="30" fill="url(#hatch)"/>
+<path d="M200 36h30M200 66h30M200 36v30M230 36h30M260 36v30M230 66v30M230 126h30M230 96v30M260 96v30M260 66h30M260 96h30M290 66v30M20 156h30M20 186h30M20 156v30M50 156h30M50 186h30M80 156h30M80 186h30M110 156h30M110 186h30M140 156h30M140 186h30M170 156v30M260 36h30M260 66h30M260 36v30M260 96h30M260 126h30M260 96v30M290 36h30M320 36v30M290 66v30M320 66v30M290 126h30M320 96v30M50 96h30M50 96v30M50 156h30M50 126v30M80 126v30M80 96h30M80 126h30M110 66h30M110 66v30M140 66v30M110 126h30M140 96v30" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="245.0" y="82.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">f</text>
+
+<text x="95.0" y="172.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">i</text>
+
+<text x="305.0" y="82.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">u</text>
+
+<text x="95.0" y="112.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">z</text>
+
+<rect x="20" y="36" width="300" height="150" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="170.0" y="18.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Carte (niveau 6, réserve : LNPTXY)</text>
+<rect x="360" y="36" width="300" height="150" fill="#fff"/>
+<line x1="360" y1="36" x2="360" y2="186" stroke="#e7e4de"/>
+<line x1="390" y1="36" x2="390" y2="186" stroke="#e7e4de"/>
+<line x1="420" y1="36" x2="420" y2="186" stroke="#e7e4de"/>
+<line x1="450" y1="36" x2="450" y2="186" stroke="#e7e4de"/>
+<line x1="480" y1="36" x2="480" y2="186" stroke="#e7e4de"/>
+<line x1="510" y1="36" x2="510" y2="186" stroke="#e7e4de"/>
+<line x1="540" y1="36" x2="540" y2="186" stroke="#e7e4de"/>
+<line x1="570" y1="36" x2="570" y2="186" stroke="#e7e4de"/>
+<line x1="600" y1="36" x2="600" y2="186" stroke="#e7e4de"/>
+<line x1="630" y1="36" x2="630" y2="186" stroke="#e7e4de"/>
+<line x1="660" y1="36" x2="660" y2="186" stroke="#e7e4de"/>
+<line x1="360" y1="36" x2="660" y2="36" stroke="#e7e4de"/>
+<line x1="360" y1="66" x2="660" y2="66" stroke="#e7e4de"/>
+<line x1="360" y1="96" x2="660" y2="96" stroke="#e7e4de"/>
+<line x1="360" y1="126" x2="660" y2="126" stroke="#e7e4de"/>
+<line x1="360" y1="156" x2="660" y2="156" stroke="#e7e4de"/>
+<line x1="360" y1="186" x2="660" y2="186" stroke="#e7e4de"/>
+<rect x="540" y="36" width="30" height="30" fill="#fe4f75"/>
+<rect x="540" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="570" y="36" width="30" height="30" fill="#fe4f75"/>
+<rect x="570" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="570" y="66" width="30" height="30" fill="#fe4f75"/>
+<rect x="570" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="570" y="96" width="30" height="30" fill="#fe4f75"/>
+<rect x="570" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="600" y="66" width="30" height="30" fill="#fe4f75"/>
+<rect x="600" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="360" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="360" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="390" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="390" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="420" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="420" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="450" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="450" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="480" y="156" width="30" height="30" fill="#4b9bcf"/>
+<rect x="480" y="156" width="30" height="30" fill="url(#hatch)"/>
+<rect x="360" y="36" width="30" height="30" fill="#fb6c2b"/>
+<rect x="360" y="66" width="30" height="30" fill="#fb6c2b"/>
+<rect x="360" y="96" width="30" height="30" fill="#fb6c2b"/>
+<rect x="360" y="126" width="30" height="30" fill="#fb6c2b"/>
+<rect x="390" y="36" width="30" height="30" fill="#fb6c2b"/>
+<rect x="390" y="66" width="30" height="30" fill="#79d7d3"/>
+<rect x="420" y="36" width="30" height="30" fill="#79d7d3"/>
+<rect x="420" y="66" width="30" height="30" fill="#79d7d3"/>
+<rect x="450" y="36" width="30" height="30" fill="#79d7d3"/>
+<rect x="480" y="36" width="30" height="30" fill="#79d7d3"/>
+<rect x="570" y="126" width="30" height="30" fill="#58a936"/>
+<rect x="600" y="126" width="30" height="30" fill="#58a936"/>
+<rect x="600" y="156" width="30" height="30" fill="#58a936"/>
+<rect x="630" y="126" width="30" height="30" fill="#58a936"/>
+<rect x="630" y="156" width="30" height="30" fill="#58a936"/>
+<rect x="510" y="156" width="30" height="30" fill="#f2bb3b"/>
+<rect x="540" y="96" width="30" height="30" fill="#f2bb3b"/>
+<rect x="540" y="126" width="30" height="30" fill="#f2bb3b"/>
+<rect x="540" y="156" width="30" height="30" fill="#f2bb3b"/>
+<rect x="570" y="156" width="30" height="30" fill="#f2bb3b"/>
+<rect x="600" y="36" width="30" height="30" fill="#8a80a0"/>
+<rect x="600" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="600" y="96" width="30" height="30" fill="#8a80a0"/>
+<rect x="600" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="630" y="36" width="30" height="30" fill="#8a80a0"/>
+<rect x="630" y="36" width="30" height="30" fill="url(#hatch)"/>
+<rect x="630" y="66" width="30" height="30" fill="#8a80a0"/>
+<rect x="630" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="630" y="96" width="30" height="30" fill="#8a80a0"/>
+<rect x="630" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="480" y="66" width="30" height="30" fill="#dbf09b"/>
+<rect x="510" y="36" width="30" height="30" fill="#dbf09b"/>
+<rect x="510" y="66" width="30" height="30" fill="#dbf09b"/>
+<rect x="510" y="96" width="30" height="30" fill="#dbf09b"/>
+<rect x="540" y="66" width="30" height="30" fill="#dbf09b"/>
+<rect x="420" y="126" width="30" height="30" fill="#f07bfb"/>
+<rect x="450" y="126" width="30" height="30" fill="#f07bfb"/>
+<rect x="480" y="96" width="30" height="30" fill="#f07bfb"/>
+<rect x="480" y="126" width="30" height="30" fill="#f07bfb"/>
+<rect x="510" y="126" width="30" height="30" fill="#f07bfb"/>
+<rect x="390" y="96" width="30" height="30" fill="#c9ccff"/>
+<rect x="390" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="390" y="126" width="30" height="30" fill="#c9ccff"/>
+<rect x="390" y="126" width="30" height="30" fill="url(#hatch)"/>
+<rect x="420" y="96" width="30" height="30" fill="#c9ccff"/>
+<rect x="420" y="96" width="30" height="30" fill="url(#hatch)"/>
+<rect x="450" y="66" width="30" height="30" fill="#c9ccff"/>
+<rect x="450" y="66" width="30" height="30" fill="url(#hatch)"/>
+<rect x="450" y="96" width="30" height="30" fill="#c9ccff"/>
+<rect x="450" y="96" width="30" height="30" fill="url(#hatch)"/>
+<path d="M540 36h30M540 66h30M540 36v30M570 36h30M600 36v30M570 66v30M570 126h30M570 96v30M600 96v30M600 66h30M600 96h30M630 66v30M360 156h30M360 186h30M360 156v30M390 156h30M390 186h30M420 156h30M420 186h30M450 156h30M450 186h30M480 156h30M480 186h30M510 156v30M360 36h30M360 36v30M360 66v30M390 66v30M360 96v30M390 96v30M360 156h30M360 126v30M390 126v30M390 36h30M390 66h30M420 36v30M390 66h30M390 96h30M390 66v30M420 36h30M420 36v30M420 96h30M450 66v30M450 36h30M450 66h30M480 36h30M480 66h30M510 36v30M570 126h30M570 156h30M570 126v30M600 126h30M600 186h30M600 156v30M630 126h30M660 126v30M630 186h30M660 156v30M510 156h30M510 186h30M510 156v30M540 96h30M540 96v30M570 96v30M540 126v30M570 126v30M540 186h30M570 156h30M570 186h30M600 156v30M600 36h30M600 66h30M600 36v30M600 96h30M600 126h30M600 96v30M630 36h30M660 36v30M630 66v30M660 66v30M630 126h30M660 96v30M480 66h30M480 96h30M480 66v30M510 36h30M510 36v30M540 36v30M510 126h30M510 96v30M540 96v30M540 66h30M540 96h30M570 66v30M420 126h30M420 156h30M420 126v30M450 126h30M450 156h30M480 96h30M480 96v30M510 96v30M480 156h30M510 126h30M510 156h30M540 126v30M390 96h30M390 96v30M390 156h30M390 126v30M420 126v30M420 96h30M420 126h30M450 66h30M450 66v30M480 66v30M450 126h30M480 96v30" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="585.0" y="82.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">f</text>
+
+<text x="435.0" y="172.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">i</text>
+
+<text x="375.0" y="82.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="435.0" y="52.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">N</text>
+
+<text x="615.0" y="142.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">P</text>
+
+<text x="555.0" y="142.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">T</text>
+
+<text x="645.0" y="82.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">u</text>
+
+<text x="525.0" y="82.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">X</text>
+
+<text x="495.0" y="142.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">Y</text>
+
+<text x="435.0" y="112.0" font-size="14" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">z</text>
+
+<rect x="360" y="36" width="300" height="150" fill="none" stroke="#2e8b57" stroke-width="3"/>
+<text x="510.0" y="18.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">Son unique solution</text>
+</svg>

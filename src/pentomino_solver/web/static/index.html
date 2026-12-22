@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pentomino Solver</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Pentomino Solver <span class="subtitle">solveurs et visualisation</span></h1>
+  <div id="status" class="status"></div>
+</header>
+<main>
+  <!-- Left: where the problem comes from -->
+  <section class="panel" id="left">
+    <nav class="tabs" data-group="source">
+      <button data-tab="free" class="active">Libre</button>
+      <button data-tab="cards">Cartes</button>
+      <button data-tab="editor">Éditeur</button>
+      <button data-tab="generate">Générer</button>
+    </nav>
+
+    <div class="tab-body" data-group="source" data-tab="free">
+      <label>Largeur du plateau
+        <select id="free-width"></select>
+      </label>
+      <fieldset>
+        <legend>Réserve de pièces</legend>
+        <div id="free-pool" class="piece-checks"></div>
+        <div class="row">
+          <button type="button" id="free-all" class="small">Toutes</button>
+          <button type="button" id="free-none" class="small">Aucune</button>
+        </div>
+        <p class="hint">Toutes cochées = choix libre parmi les 12 pièces.</p>
+      </fieldset>
+      <button id="free-load" class="primary">Charger ce problème</button>
+    </div>
+
+    <div class="tab-body hidden" data-group="source" data-tab="cards">
+      <div class="row"><button id="cards-refresh" class="small">Actualiser</button></div>
+      <div id="cards-list" class="list"></div>
+    </div>
+
+    <div class="tab-body hidden" data-group="source" data-tab="editor">
+      <p class="hint">Choisissez une pièce, puis cliquez sur le plateau pour la poser.
+        Clic sur une pièce du plateau : la retirer. Touches <kbd>R</kbd> tourner, <kbd>F</kbd> retourner.</p>
+      <label>Largeur du plateau <select id="ed-width"></select></label>
+      <div id="ed-palette" class="palette"></div>
+      <div class="row">
+        <button type="button" id="ed-rotate" class="small">Tourner (R)</button>
+        <button type="button" id="ed-flip" class="small">Retourner (F)</button>
+        <button type="button" id="ed-clear" class="small">Vider</button>
+      </div>
+      <fieldset>
+        <legend>Réserve pour compléter</legend>
+        <label class="inline"><input type="radio" name="ed-pool" value="free" checked> libre (toutes les pièces non pré-posées)</label>
+        <label class="inline"><input type="radio" name="ed-pool" value="exact"> pièces choisies :</label>
+        <div id="ed-pool" class="piece-checks"></div>
+      </fieldset>
+      <label>Nom de la carte <input id="ed-name" value="Ma carte"></label>
+      <label>Fichier dans cards/ <input id="ed-file" value="mes-cartes.txt"></label>
+      <div class="row">
+        <button id="ed-save" class="primary">Enregistrer la carte</button>
+      </div>
+      <pre id="ed-text" class="card-text"></pre>
+    </div>
+
+    <div class="tab-body hidden" data-group="source" data-tab="generate">
+      <label>Niveau (pièces à placer) <select id="gen-level"></select></label>
+      <label>Largeur <select id="gen-width"></select></label>
+      <label>Nombre de cartes <input id="gen-count" type="number" min="1" max="20" value="3"></label>
+      <label>Graine (vide = au hasard) <input id="gen-seed" type="number" min="0"></label>
+      <label class="inline"><input id="gen-free" type="checkbox"> réserve libre (plus difficile)</label>
+      <label class="inline"><input id="gen-multi" type="checkbox"> accepter plusieurs solutions</label>
+      <button id="gen-run" class="primary">Générer</button>
+      <div id="gen-list" class="list"></div>
+      <div class="row">
+        <input id="gen-file" value="cartes-generees.txt">
+        <button id="gen-save" class="small" disabled>Enregistrer toutes</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Center: board and trace player -->
+  <section class="panel" id="center">
+    <div id="problem-title" class="problem-title"></div>
+    <div id="board-wrap"><canvas id="board"></canvas></div>
+    <div id="board-caption" class="caption"></div>
+    <div id="player" class="player hidden">
+      <div class="row controls">
+        <button id="pl-start" title="Début">⏮</button>
+        <button id="pl-back" title="Pas arrière">◀︎</button>
+        <button id="pl-play" title="Lecture / pause" class="primary">▶</button>
+        <button id="pl-fwd" title="Pas avant">▶︎|</button>
+        <button id="pl-end" title="Fin">⏭</button>
+        <button id="pl-prev-sol" title="Solution précédente">◀ sol.</button>
+        <button id="pl-next-sol" title="Solution suivante">sol. ▶</button>
+      </div>
+      <input id="pl-pos" type="range" min="0" max="0" value="0">
+      <div class="row">
+        <label class="inline">Vitesse <input id="pl-speed" type="range" min="0" max="100" value="35"></label>
+        <span id="pl-speed-label"></span>
+      </div>
+      <div id="pl-counters" class="counters"></div>
+    </div>
+  </section>
+
+  <!-- Right: solver, results, comparison -->
+  <section class="panel" id="right">
+    <nav class="tabs" data-group="run">
+      <button data-tab="solve" class="active">Résoudre</button>
+      <button data-tab="compare">Comparer</button>
+    </nav>
+    <div class="tab-body" data-group="run" data-tab="solve">
+      <label>Solveur <select id="solver"></select></label>
+      <p id="solver-desc" class="hint"></p>
+      <label>Nombre de solutions (0 = toutes) <input id="limit" type="number" min="0" value="1"></label>
+      <label>Plafond d'effort, en <span id="max-nodes-unit">placements essayés</span> (vide = aucun) <input id="max-nodes" type="number" min="1"></label>
+      <label class="inline"><input id="want-trace" type="checkbox" checked> enregistrer le chemin de résolution</label>
+      <label>Plafond d'événements <input id="max-events" type="number" min="1"></label>
+      <button id="solve" class="primary">Résoudre</button>
+      <div id="result" class="result"></div>
+      <div id="solutions" class="solutions"></div>
+    </div>
+    <div class="tab-body hidden" data-group="run" data-tab="compare">
+      <p class="hint">Lance tous les solveurs disponibles sur le problème courant.</p>
+      <label class="inline"><input id="cmp-all" type="checkbox"> toutes les solutions (sinon la première)</label>
+      <label>Plafond d'effort, dans l'unité de chaque solveur <input id="cmp-max-nodes" type="number" min="1"></label>
+      <button id="cmp-run" class="primary">Lancer la comparaison</button>
+      <div id="cmp-result"></div>
+    </div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,851 @@
+{
+ "date": "2026-12-22",
+ "machine": "Windows 11, 12th Gen Intel(R) Core(TM) i5-12500 \u00e0 3,00 GHz",
+ "python": "3.14.3",
+ "runs": [
+  {
+   "width": 6,
+   "solver": "numba-bitmask",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 49956,
+   "effort_unit": "placements",
+   "seconds": 0.0027747000276576728
+  },
+  {
+   "width": 6,
+   "solver": "numba-bitmask-prune",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 39547,
+   "effort_unit": "placements",
+   "seconds": 0.0014718000020366162
+  },
+  {
+   "width": 6,
+   "solver": "numba-dlx",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 23304,
+   "effort_unit": "placements",
+   "seconds": 0.01478779999888502
+  },
+  {
+   "width": 6,
+   "solver": "numba-memo",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 38590,
+   "effort_unit": "placements",
+   "seconds": 0.0049291999894194305,
+   "extra": {
+    "states": 32798,
+    "hits": 4550
+   }
+  },
+  {
+   "width": 6,
+   "solver": "numba-bitmask-mrv",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 23304,
+   "effort_unit": "placements",
+   "seconds": 0.012896200001705438
+  },
+  {
+   "width": 6,
+   "solver": "bitmask",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 49956,
+   "effort_unit": "placements",
+   "seconds": 0.06133259998750873
+  },
+  {
+   "width": 6,
+   "solver": "bitmask-prune",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 39547,
+   "effort_unit": "placements",
+   "seconds": 0.05663190002087504
+  },
+  {
+   "width": 6,
+   "solver": "dlx",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 23304,
+   "effort_unit": "placements",
+   "seconds": 1.3149280000070576
+  },
+  {
+   "width": 6,
+   "solver": "memo",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 38590,
+   "effort_unit": "placements",
+   "seconds": 0.055018500017467886,
+   "extra": {
+    "states": 32798,
+    "hits": 4550
+   }
+  },
+  {
+   "width": 6,
+   "solver": "bitmask-mrv",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 23304,
+   "effort_unit": "placements",
+   "seconds": 0.31460969999898225
+  },
+  {
+   "width": 6,
+   "solver": "naive",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 49956,
+   "effort_unit": "placements",
+   "seconds": 1.3594654999906197
+  },
+  {
+   "width": 6,
+   "solver": "rust-bitmask",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 49956,
+   "effort_unit": "placements",
+   "seconds": 0.002654800016898662
+  },
+  {
+   "width": 6,
+   "solver": "rust-bitmask-prune",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 39547,
+   "effort_unit": "placements",
+   "seconds": 0.0014355000166688114
+  },
+  {
+   "width": 6,
+   "solver": "rust-dlx",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 23304,
+   "effort_unit": "placements",
+   "seconds": 0.016846300015458837
+  },
+  {
+   "width": 6,
+   "solver": "rust-memo",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 38590,
+   "effort_unit": "placements",
+   "seconds": 0.0033737000194378197,
+   "extra": {
+    "states": 32798,
+    "hits": 4550
+   }
+  },
+  {
+   "width": 6,
+   "solver": "rust-bitmask-mrv",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 23304,
+   "effort_unit": "placements",
+   "seconds": 0.011219300009543076
+  },
+  {
+   "width": 6,
+   "solver": "asp",
+   "kind": "clingo",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 19354,
+   "effort_unit": "choices",
+   "seconds": 0.2420257999910973,
+   "extra": {
+    "conflicts": 17051,
+    "restarts": 0,
+    "atoms": 6272,
+    "rules": 7080,
+    "ground_seconds": 0.021363699983339757
+   }
+  },
+  {
+   "width": 6,
+   "solver": "cpsat",
+   "kind": "ortools",
+   "date": "2026-12-22",
+   "count": 2164,
+   "nodes": 110419,
+   "effort_unit": "branches",
+   "seconds": 0.5606264999951236,
+   "extra": {
+    "conflicts": 5412,
+    "restarts": 0,
+    "propagations": 3380859,
+    "build_seconds": 0.007286599982762709,
+    "solver_seconds": 0.5531813
+   }
+  },
+  {
+   "width": 7,
+   "solver": "numba-bitmask",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 194603,
+   "effort_unit": "placements",
+   "seconds": 0.010929599986411631
+  },
+  {
+   "width": 7,
+   "solver": "numba-bitmask-prune",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 150052,
+   "effort_unit": "placements",
+   "seconds": 0.005724799993913621
+  },
+  {
+   "width": 7,
+   "solver": "numba-dlx",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 90189,
+   "effort_unit": "placements",
+   "seconds": 0.05467720000888221
+  },
+  {
+   "width": 7,
+   "solver": "numba-memo",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 116522,
+   "effort_unit": "placements",
+   "seconds": 0.012966200010851026,
+   "extra": {
+    "states": 95767,
+    "hits": 18399
+   }
+  },
+  {
+   "width": 7,
+   "solver": "numba-bitmask-mrv",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 90189,
+   "effort_unit": "placements",
+   "seconds": 0.05970830001751892
+  },
+  {
+   "width": 7,
+   "solver": "bitmask",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 194603,
+   "effort_unit": "placements",
+   "seconds": 0.32319120000465773
+  },
+  {
+   "width": 7,
+   "solver": "bitmask-prune",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 150052,
+   "effort_unit": "placements",
+   "seconds": 0.29907309997361153
+  },
+  {
+   "width": 7,
+   "solver": "dlx",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 90189,
+   "effort_unit": "placements",
+   "seconds": 5.103639799985103
+  },
+  {
+   "width": 7,
+   "solver": "memo",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 116522,
+   "effort_unit": "placements",
+   "seconds": 0.20265099999960512,
+   "extra": {
+    "states": 95767,
+    "hits": 18399
+   }
+  },
+  {
+   "width": 7,
+   "solver": "bitmask-mrv",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 90189,
+   "effort_unit": "placements",
+   "seconds": 2.009101500007091
+  },
+  {
+   "width": 7,
+   "solver": "naive",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 194603,
+   "effort_unit": "placements",
+   "seconds": 4.432053800002905
+  },
+  {
+   "width": 7,
+   "solver": "rust-bitmask",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 194603,
+   "effort_unit": "placements",
+   "seconds": 0.010967199981678277
+  },
+  {
+   "width": 7,
+   "solver": "rust-bitmask-prune",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 150052,
+   "effort_unit": "placements",
+   "seconds": 0.005804400017950684
+  },
+  {
+   "width": 7,
+   "solver": "rust-dlx",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 90189,
+   "effort_unit": "placements",
+   "seconds": 0.06333200001972727
+  },
+  {
+   "width": 7,
+   "solver": "rust-memo",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 116522,
+   "effort_unit": "placements",
+   "seconds": 0.008559000008972362,
+   "extra": {
+    "states": 95767,
+    "hits": 18399
+   }
+  },
+  {
+   "width": 7,
+   "solver": "rust-bitmask-mrv",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 90189,
+   "effort_unit": "placements",
+   "seconds": 0.05165489998762496
+  },
+  {
+   "width": 7,
+   "solver": "asp",
+   "kind": "clingo",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 68078,
+   "effort_unit": "choices",
+   "seconds": 0.8662275999959093,
+   "extra": {
+    "conflicts": 62114,
+    "restarts": 1,
+    "atoms": 7852,
+    "rules": 8860,
+    "ground_seconds": 0.02482739998959005
+   }
+  },
+  {
+   "width": 7,
+   "solver": "cpsat",
+   "kind": "ortools",
+   "date": "2026-12-22",
+   "count": 5584,
+   "nodes": 184396,
+   "effort_unit": "branches",
+   "seconds": 1.0800960999913514,
+   "extra": {
+    "conflicts": 8931,
+    "restarts": 0,
+    "propagations": 8050304,
+    "build_seconds": 0.00877099999343045,
+    "solver_seconds": 1.0709238
+   }
+  },
+  {
+   "width": 8,
+   "solver": "numba-bitmask",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 654296,
+   "effort_unit": "placements",
+   "seconds": 0.03973509999923408
+  },
+  {
+   "width": 8,
+   "solver": "numba-bitmask-prune",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 507854,
+   "effort_unit": "placements",
+   "seconds": 0.022207500005606562
+  },
+  {
+   "width": 8,
+   "solver": "numba-dlx",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 306671,
+   "effort_unit": "placements",
+   "seconds": 0.187800799991237
+  },
+  {
+   "width": 8,
+   "solver": "numba-memo",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 290752,
+   "effort_unit": "placements",
+   "seconds": 0.033547300001373515,
+   "extra": {
+    "states": 224591,
+    "hits": 62464
+   }
+  },
+  {
+   "width": 8,
+   "solver": "numba-bitmask-mrv",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 306671,
+   "effort_unit": "placements",
+   "seconds": 0.23391880001872778
+  },
+  {
+   "width": 8,
+   "solver": "bitmask",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 654296,
+   "effort_unit": "placements",
+   "seconds": 1.1395345000200905
+  },
+  {
+   "width": 8,
+   "solver": "bitmask-prune",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 507854,
+   "effort_unit": "placements",
+   "seconds": 1.0353578999929596
+  },
+  {
+   "width": 8,
+   "solver": "dlx",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 306671,
+   "effort_unit": "placements",
+   "seconds": 17.442805200000294
+  },
+  {
+   "width": 8,
+   "solver": "memo",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 290752,
+   "effort_unit": "placements",
+   "seconds": 0.5192754999734461,
+   "extra": {
+    "states": 224591,
+    "hits": 62464
+   }
+  },
+  {
+   "width": 8,
+   "solver": "bitmask-mrv",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 306671,
+   "effort_unit": "placements",
+   "seconds": 6.869657300005201
+  },
+  {
+   "width": 8,
+   "solver": "naive",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 654296,
+   "effort_unit": "placements",
+   "seconds": 12.574233799998183
+  },
+  {
+   "width": 8,
+   "solver": "rust-bitmask",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 654296,
+   "effort_unit": "placements",
+   "seconds": 0.04006269999081269
+  },
+  {
+   "width": 8,
+   "solver": "rust-bitmask-prune",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 507854,
+   "effort_unit": "placements",
+   "seconds": 0.022567299980437383
+  },
+  {
+   "width": 8,
+   "solver": "rust-dlx",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 306671,
+   "effort_unit": "placements",
+   "seconds": 0.2259660999989137
+  },
+  {
+   "width": 8,
+   "solver": "rust-memo",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 290752,
+   "effort_unit": "placements",
+   "seconds": 0.020590900006936863,
+   "extra": {
+    "states": 224591,
+    "hits": 62464
+   }
+  },
+  {
+   "width": 8,
+   "solver": "rust-bitmask-mrv",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 306671,
+   "effort_unit": "placements",
+   "seconds": 0.20428969999193214
+  },
+  {
+   "width": 8,
+   "solver": "asp",
+   "kind": "clingo",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 212615,
+   "effort_unit": "choices",
+   "seconds": 2.881636999984039,
+   "extra": {
+    "conflicts": 197667,
+    "restarts": 3,
+    "atoms": 9432,
+    "rules": 10640,
+    "ground_seconds": 0.030535500001860783
+   }
+  },
+  {
+   "width": 8,
+   "solver": "cpsat",
+   "kind": "ortools",
+   "date": "2026-12-22",
+   "count": 13632,
+   "nodes": 325891,
+   "effort_unit": "branches",
+   "seconds": 3.012115300021833,
+   "extra": {
+    "conflicts": 17835,
+    "restarts": 0,
+    "propagations": 19725219,
+    "build_seconds": 0.010332400008337572,
+    "solver_seconds": 3.0016373
+   }
+  },
+  {
+   "width": 12,
+   "solver": "numba-bitmask",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 8387259,
+   "effort_unit": "placements",
+   "seconds": 0.7166043999895919
+  },
+  {
+   "width": 12,
+   "solver": "numba-bitmask-prune",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 7233413,
+   "effort_unit": "placements",
+   "seconds": 0.5031733999785502
+  },
+  {
+   "width": 12,
+   "solver": "numba-dlx",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 4754112,
+   "effort_unit": "placements",
+   "seconds": 4.101341500005219
+  },
+  {
+   "width": 12,
+   "solver": "numba-memo",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 1172902,
+   "effort_unit": "placements",
+   "seconds": 0.16486469999654219,
+   "extra": {
+    "states": 800323,
+    "hits": 372511
+   }
+  },
+  {
+   "width": 12,
+   "solver": "numba-bitmask-mrv",
+   "kind": "numba",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 4754112,
+   "effort_unit": "placements",
+   "seconds": 6.831256000004942
+  },
+  {
+   "width": 12,
+   "solver": "bitmask",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 8387259,
+   "effort_unit": "placements",
+   "seconds": 16.827542999992147
+  },
+  {
+   "width": 12,
+   "solver": "bitmask-prune",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 7233413,
+   "effort_unit": "placements",
+   "seconds": 21.020182100008242
+  },
+  {
+   "width": 12,
+   "solver": "dlx",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 4754112,
+   "effort_unit": "placements",
+   "seconds": 374.19415970001137
+  },
+  {
+   "width": 12,
+   "solver": "memo",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 1172902,
+   "effort_unit": "placements",
+   "seconds": 2.588781200000085,
+   "extra": {
+    "states": 800323,
+    "hits": 372511
+   }
+  },
+  {
+   "width": 12,
+   "solver": "bitmask-mrv",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 4754112,
+   "effort_unit": "placements",
+   "seconds": 190.04834940002183
+  },
+  {
+   "width": 12,
+   "solver": "naive",
+   "kind": "python",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 8387259,
+   "effort_unit": "placements",
+   "seconds": 92.66130949999206
+  },
+  {
+   "width": 12,
+   "solver": "rust-bitmask",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 8387259,
+   "effort_unit": "placements",
+   "seconds": 0.7197789000056218
+  },
+  {
+   "width": 12,
+   "solver": "rust-bitmask-prune",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 7233413,
+   "effort_unit": "placements",
+   "seconds": 0.5044172999914736
+  },
+  {
+   "width": 12,
+   "solver": "rust-dlx",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 4754112,
+   "effort_unit": "placements",
+   "seconds": 4.734191499999724
+  },
+  {
+   "width": 12,
+   "solver": "rust-memo",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 1172902,
+   "effort_unit": "placements",
+   "seconds": 0.10069099999964237,
+   "extra": {
+    "states": 800323,
+    "hits": 372511
+   }
+  },
+  {
+   "width": 12,
+   "solver": "rust-bitmask-mrv",
+   "kind": "rust",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 4754112,
+   "effort_unit": "placements",
+   "seconds": 6.007376499997918
+  },
+  {
+   "width": 12,
+   "solver": "asp",
+   "kind": "clingo",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 2552171,
+   "effort_unit": "choices",
+   "seconds": 55.551246399991214,
+   "extra": {
+    "conflicts": 2534805,
+    "restarts": 13,
+    "atoms": 15752,
+    "rules": 17760,
+    "ground_seconds": 0.057199699978809804
+   }
+  },
+  {
+   "width": 12,
+   "solver": "cpsat",
+   "kind": "ortools",
+   "date": "2026-12-22",
+   "count": 4040,
+   "nodes": 543022,
+   "effort_unit": "branches",
+   "seconds": 35.70245949999662,
+   "extra": {
+    "conflicts": 154606,
+    "restarts": 0,
+    "propagations": 49809048,
+    "build_seconds": 0.01707840000744909,
+    "solver_seconds": 35.6850789
+   }
+  }
+ ],
+ "depth_5x7": {
+  "bitmask": [
+   37,
+   592,
+   3356,
+   13398,
+   54043,
+   117593,
+   5584
+  ],
+  "bitmask-prune": [
+   37,
+   566,
+   2944,
+   12046,
+   47517,
+   81358,
+   5584
+  ]
+ }
+}

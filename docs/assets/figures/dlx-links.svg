@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="350" viewBox="0 0 830 350" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(0,0,0,.28)" stroke-width="1.6"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="150.0" y="32.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">racine</text>
+<text x="226.0" y="32.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">case 0</text>
+<text x="226.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">S = 2</text>
+<text x="302.0" y="32.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">case 1</text>
+<text x="302.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">S = 2</text>
+<text x="378.0" y="32.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">case 2</text>
+<text x="378.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">S = 2</text>
+<text x="476.0" y="32.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">pièce P</text>
+<text x="476.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">S = 2</text>
+<text x="552.0" y="32.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">pièce Q</text>
+<text x="552.0" y="328.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">S = 2</text>
+<text x="20.0" y="118.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">placement 0</text>
+<text x="20.0" y="174.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">placement 1</text>
+<text x="20.0" y="230.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">placement 2</text>
+<text x="20.0" y="286.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">placement 3</text>
+<line x1="169.0" y1="57.0" x2="201.0" y2="57.0" stroke="#aaa69e" stroke-width="2"/><polygon points="207.0,57.0 198.0,61.3 198.0,52.7" fill="#aaa69e"/>
+<line x1="207.0" y1="67.0" x2="175.0" y2="67.0" stroke="#aaa69e" stroke-width="2"/><polygon points="169.0,67.0 178.0,62.7 178.0,71.3" fill="#aaa69e"/>
+<line x1="245.0" y1="57.0" x2="277.0" y2="57.0" stroke="#aaa69e" stroke-width="2"/><polygon points="283.0,57.0 274.0,61.3 274.0,52.7" fill="#aaa69e"/>
+<line x1="231.0" y1="76.0" x2="231.0" y2="98.0" stroke="#aaa69e" stroke-width="2"/><polygon points="231.0,104.0 226.7,95.0 235.3,95.0" fill="#aaa69e"/>
+<line x1="283.0" y1="67.0" x2="251.0" y2="67.0" stroke="#aaa69e" stroke-width="2"/><polygon points="245.0,67.0 254.0,62.7 254.0,71.3" fill="#aaa69e"/>
+<line x1="321.0" y1="57.0" x2="353.0" y2="57.0" stroke="#aaa69e" stroke-width="2"/><polygon points="359.0,57.0 350.0,61.3 350.0,52.7" fill="#aaa69e"/>
+<line x1="307.0" y1="76.0" x2="307.0" y2="154.0" stroke="#aaa69e" stroke-width="2"/><polygon points="307.0,160.0 302.7,151.0 311.3,151.0" fill="#aaa69e"/>
+<line x1="359.0" y1="67.0" x2="327.0" y2="67.0" stroke="#aaa69e" stroke-width="2"/><polygon points="321.0,67.0 330.0,62.7 330.0,71.3" fill="#aaa69e"/>
+<line x1="383.0" y1="76.0" x2="383.0" y2="98.0" stroke="#aaa69e" stroke-width="2"/><polygon points="383.0,104.0 378.7,95.0 387.3,95.0" fill="#aaa69e"/>
+<line x1="481.0" y1="76.0" x2="481.0" y2="98.0" stroke="#aaa69e" stroke-width="2"/><polygon points="481.0,104.0 476.7,95.0 485.3,95.0" fill="#aaa69e"/>
+<line x1="557.0" y1="76.0" x2="557.0" y2="210.0" stroke="#aaa69e" stroke-width="2"/><polygon points="557.0,216.0 552.7,207.0 561.3,207.0" fill="#aaa69e"/>
+<line x1="245.0" y1="113.0" x2="353.0" y2="113.0" stroke="#aaa69e" stroke-width="2"/><polygon points="359.0,113.0 350.0,117.3 350.0,108.7" fill="#aaa69e"/>
+<line x1="221.0" y1="104.0" x2="221.0" y2="82.0" stroke="#aaa69e" stroke-width="2"/><polygon points="221.0,76.0 225.3,85.0 216.7,85.0" fill="#aaa69e"/>
+<line x1="231.0" y1="132.0" x2="231.0" y2="154.0" stroke="#aaa69e" stroke-width="2"/><polygon points="231.0,160.0 226.7,151.0 235.3,151.0" fill="#aaa69e"/>
+<line x1="359.0" y1="123.0" x2="251.0" y2="123.0" stroke="#8e5bd6" stroke-width="2"/><polygon points="245.0,123.0 254.0,118.7 254.0,127.3" fill="#8e5bd6"/>
+<line x1="397.0" y1="113.0" x2="451.0" y2="113.0" stroke="#257de0" stroke-width="2"/><polygon points="457.0,113.0 448.0,117.3 448.0,108.7" fill="#257de0"/>
+<line x1="373.0" y1="104.0" x2="373.0" y2="82.0" stroke="#d63384" stroke-width="2"/><polygon points="373.0,76.0 377.3,85.0 368.7,85.0" fill="#d63384"/>
+<line x1="383.0" y1="132.0" x2="383.0" y2="266.0" stroke="#2e8b57" stroke-width="2"/><polygon points="383.0,272.0 378.7,263.0 387.3,263.0" fill="#2e8b57"/>
+<line x1="457.0" y1="123.0" x2="403.0" y2="123.0" stroke="#aaa69e" stroke-width="2"/><polygon points="397.0,123.0 406.0,118.7 406.0,127.3" fill="#aaa69e"/>
+<line x1="471.0" y1="104.0" x2="471.0" y2="82.0" stroke="#aaa69e" stroke-width="2"/><polygon points="471.0,76.0 475.3,85.0 466.7,85.0" fill="#aaa69e"/>
+<line x1="481.0" y1="132.0" x2="481.0" y2="154.0" stroke="#aaa69e" stroke-width="2"/><polygon points="481.0,160.0 476.7,151.0 485.3,151.0" fill="#aaa69e"/>
+<line x1="245.0" y1="169.0" x2="277.0" y2="169.0" stroke="#aaa69e" stroke-width="2"/><polygon points="283.0,169.0 274.0,173.3 274.0,164.7" fill="#aaa69e"/>
+<line x1="221.0" y1="160.0" x2="221.0" y2="138.0" stroke="#aaa69e" stroke-width="2"/><polygon points="221.0,132.0 225.3,141.0 216.7,141.0" fill="#aaa69e"/>
+<line x1="283.0" y1="179.0" x2="251.0" y2="179.0" stroke="#aaa69e" stroke-width="2"/><polygon points="245.0,179.0 254.0,174.7 254.0,183.3" fill="#aaa69e"/>
+<line x1="321.0" y1="169.0" x2="451.0" y2="169.0" stroke="#aaa69e" stroke-width="2"/><polygon points="457.0,169.0 448.0,173.3 448.0,164.7" fill="#aaa69e"/>
+<line x1="297.0" y1="160.0" x2="297.0" y2="82.0" stroke="#aaa69e" stroke-width="2"/><polygon points="297.0,76.0 301.3,85.0 292.7,85.0" fill="#aaa69e"/>
+<line x1="307.0" y1="188.0" x2="307.0" y2="210.0" stroke="#aaa69e" stroke-width="2"/><polygon points="307.0,216.0 302.7,207.0 311.3,207.0" fill="#aaa69e"/>
+<line x1="457.0" y1="179.0" x2="327.0" y2="179.0" stroke="#aaa69e" stroke-width="2"/><polygon points="321.0,179.0 330.0,174.7 330.0,183.3" fill="#aaa69e"/>
+<line x1="471.0" y1="160.0" x2="471.0" y2="138.0" stroke="#aaa69e" stroke-width="2"/><polygon points="471.0,132.0 475.3,141.0 466.7,141.0" fill="#aaa69e"/>
+<line x1="321.0" y1="225.0" x2="527.0" y2="225.0" stroke="#aaa69e" stroke-width="2"/><polygon points="533.0,225.0 524.0,229.3 524.0,220.7" fill="#aaa69e"/>
+<line x1="297.0" y1="216.0" x2="297.0" y2="194.0" stroke="#aaa69e" stroke-width="2"/><polygon points="297.0,188.0 301.3,197.0 292.7,197.0" fill="#aaa69e"/>
+<line x1="533.0" y1="235.0" x2="327.0" y2="235.0" stroke="#aaa69e" stroke-width="2"/><polygon points="321.0,235.0 330.0,230.7 330.0,239.3" fill="#aaa69e"/>
+<line x1="547.0" y1="216.0" x2="547.0" y2="82.0" stroke="#aaa69e" stroke-width="2"/><polygon points="547.0,76.0 551.3,85.0 542.7,85.0" fill="#aaa69e"/>
+<line x1="557.0" y1="244.0" x2="557.0" y2="266.0" stroke="#aaa69e" stroke-width="2"/><polygon points="557.0,272.0 552.7,263.0 561.3,263.0" fill="#aaa69e"/>
+<line x1="397.0" y1="281.0" x2="527.0" y2="281.0" stroke="#aaa69e" stroke-width="2"/><polygon points="533.0,281.0 524.0,285.3 524.0,276.7" fill="#aaa69e"/>
+<line x1="373.0" y1="272.0" x2="373.0" y2="138.0" stroke="#aaa69e" stroke-width="2"/><polygon points="373.0,132.0 377.3,141.0 368.7,141.0" fill="#aaa69e"/>
+<line x1="533.0" y1="291.0" x2="403.0" y2="291.0" stroke="#aaa69e" stroke-width="2"/><polygon points="397.0,291.0 406.0,286.7 406.0,295.3" fill="#aaa69e"/>
+<line x1="547.0" y1="272.0" x2="547.0" y2="250.0" stroke="#aaa69e" stroke-width="2"/><polygon points="547.0,244.0 551.3,253.0 542.7,253.0" fill="#aaa69e"/>
+<rect x="132.0" y="49.0" width="36" height="26" rx="5" fill="#d9e8fa" stroke="#2b2b2b" stroke-width="1.5"/><text x="150.0" y="63.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">0</text>
+<rect x="208.0" y="49.0" width="36" height="26" rx="5" fill="#d9e8fa" stroke="#2b2b2b" stroke-width="1.5"/><text x="226.0" y="63.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">1</text>
+<rect x="284.0" y="49.0" width="36" height="26" rx="5" fill="#d9e8fa" stroke="#2b2b2b" stroke-width="1.5"/><text x="302.0" y="63.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">2</text>
+<rect x="360.0" y="49.0" width="36" height="26" rx="5" fill="#d9e8fa" stroke="#2b2b2b" stroke-width="1.5"/><text x="378.0" y="63.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">3</text>
+<rect x="458.0" y="49.0" width="36" height="26" rx="5" fill="#d9e8fa" stroke="#2b2b2b" stroke-width="1.5"/><text x="476.0" y="63.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">4</text>
+<rect x="534.0" y="49.0" width="36" height="26" rx="5" fill="#d9e8fa" stroke="#2b2b2b" stroke-width="1.5"/><text x="552.0" y="63.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">5</text>
+<rect x="208.0" y="105.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="226.0" y="119.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">6</text>
+<rect x="360.0" y="105.0" width="36" height="26" rx="5" fill="#ffe9a8" stroke="#2b2b2b" stroke-width="2.5"/><text x="378.0" y="119.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">7</text>
+<rect x="458.0" y="105.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="476.0" y="119.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">8</text>
+<rect x="208.0" y="161.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="226.0" y="175.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">9</text>
+<rect x="284.0" y="161.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="302.0" y="175.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">10</text>
+<rect x="458.0" y="161.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="476.0" y="175.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">11</text>
+<rect x="284.0" y="217.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="302.0" y="231.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">12</text>
+<rect x="534.0" y="217.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="552.0" y="231.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">13</text>
+<rect x="360.0" y="273.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="378.0" y="287.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">14</text>
+<rect x="534.0" y="273.0" width="36" height="26" rx="5" fill="#f1efea" stroke="#2b2b2b" stroke-width="1.5"/><text x="552.0" y="287.0" font-size="13" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">15</text>
+<text x="610.0" y="62.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600" dominant-baseline="middle">Le nœud 7</text>
+<text x="610.0" y="92.0" font-size="13" fill="#8e5bd6" text-anchor="start" font-weight="600" dominant-baseline="middle">L[7] = 6</text>
+<text x="696.0" y="92.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">à gauche</text>
+<text x="610.0" y="118.0" font-size="13" fill="#257de0" text-anchor="start" font-weight="600" dominant-baseline="middle">R[7] = 8</text>
+<text x="696.0" y="118.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">à droite</text>
+<text x="610.0" y="144.0" font-size="13" fill="#d63384" text-anchor="start" font-weight="600" dominant-baseline="middle">U[7] = 3</text>
+<text x="696.0" y="144.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">au-dessus</text>
+<text x="610.0" y="170.0" font-size="13" fill="#2e8b57" text-anchor="start" font-weight="600" dominant-baseline="middle">D[7] = 14</text>
+<text x="696.0" y="170.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">en dessous</text>
+<text x="610.0" y="196.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600" dominant-baseline="middle">C[7] = 3</text>
+<text x="696.0" y="196.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">sa colonne</text>
+<text x="610.0" y="222.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600" dominant-baseline="middle">ROW[7] = 0</text>
+<text x="696.0" y="222.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">son placement</text>
+<text x="610.0" y="262.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600" dominant-baseline="middle">S[3] = 2</text>
+<text x="696.0" y="262.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">taille de la colonne 3</text>
+</svg>

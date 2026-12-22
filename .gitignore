@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+rust/target/
+.pytest_cache/
+*.so
+*.pyd
+.idea/
+site/
+# Official challenge cards: personal use only, never published
+cards/officielles*

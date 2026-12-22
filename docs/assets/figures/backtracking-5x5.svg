@@ -1,0 +1,500 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="340" viewBox="0 0 860 340" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(0,0,0,.28)" stroke-width="1.6"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="30.0" y="20" width="100" height="100" fill="#fff"/>
+<line x1="30.0" y1="20" x2="30.0" y2="120" stroke="#e7e4de"/>
+<line x1="50.0" y1="20" x2="50.0" y2="120" stroke="#e7e4de"/>
+<line x1="70.0" y1="20" x2="70.0" y2="120" stroke="#e7e4de"/>
+<line x1="90.0" y1="20" x2="90.0" y2="120" stroke="#e7e4de"/>
+<line x1="110.0" y1="20" x2="110.0" y2="120" stroke="#e7e4de"/>
+<line x1="130.0" y1="20" x2="130.0" y2="120" stroke="#e7e4de"/>
+<line x1="30.0" y1="20" x2="130.0" y2="20" stroke="#e7e4de"/>
+<line x1="30.0" y1="40" x2="130.0" y2="40" stroke="#e7e4de"/>
+<line x1="30.0" y1="60" x2="130.0" y2="60" stroke="#e7e4de"/>
+<line x1="30.0" y1="80" x2="130.0" y2="80" stroke="#e7e4de"/>
+<line x1="30.0" y1="100" x2="130.0" y2="100" stroke="#e7e4de"/>
+<line x1="30.0" y1="120" x2="130.0" y2="120" stroke="#e7e4de"/>
+<rect x="30.0" y="20" width="20" height="20" fill="#fe4f75"/>
+<rect x="30.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="50.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="50.0" y="60" width="20" height="20" fill="#fe4f75"/>
+<rect x="70.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<path d="M30.0 20h20M30.0 20v20M50.0 20v20M30.0 60h20M30.0 40v20M50.0 40h20M50.0 80h20M50.0 60v20M70.0 60v20M70.0 40h20M70.0 60h20M90.0 40v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="60.0" y="51.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<rect x="30.0" y="20" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="80.0" y="138.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1. pose F</text>
+<rect x="170.0" y="20" width="100" height="100" fill="#fff"/>
+<line x1="170.0" y1="20" x2="170.0" y2="120" stroke="#e7e4de"/>
+<line x1="190.0" y1="20" x2="190.0" y2="120" stroke="#e7e4de"/>
+<line x1="210.0" y1="20" x2="210.0" y2="120" stroke="#e7e4de"/>
+<line x1="230.0" y1="20" x2="230.0" y2="120" stroke="#e7e4de"/>
+<line x1="250.0" y1="20" x2="250.0" y2="120" stroke="#e7e4de"/>
+<line x1="270.0" y1="20" x2="270.0" y2="120" stroke="#e7e4de"/>
+<line x1="170.0" y1="20" x2="270.0" y2="20" stroke="#e7e4de"/>
+<line x1="170.0" y1="40" x2="270.0" y2="40" stroke="#e7e4de"/>
+<line x1="170.0" y1="60" x2="270.0" y2="60" stroke="#e7e4de"/>
+<line x1="170.0" y1="80" x2="270.0" y2="80" stroke="#e7e4de"/>
+<line x1="170.0" y1="100" x2="270.0" y2="100" stroke="#e7e4de"/>
+<line x1="170.0" y1="120" x2="270.0" y2="120" stroke="#e7e4de"/>
+<rect x="170.0" y="20" width="20" height="20" fill="#fe4f75"/>
+<rect x="170.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="190.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="190.0" y="60" width="20" height="20" fill="#fe4f75"/>
+<rect x="210.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="170.0" y="60" width="20" height="20" fill="#fb6c2b"/>
+<rect x="170.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="190.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="210.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="230.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<path d="M170.0 20h20M170.0 20v20M190.0 20v20M170.0 60h20M170.0 40v20M190.0 40h20M190.0 80h20M190.0 60v20M210.0 60v20M210.0 40h20M210.0 60h20M230.0 40v20M170.0 60h20M170.0 60v20M190.0 60v20M170.0 100h20M170.0 80v20M190.0 80h20M190.0 100h20M210.0 80h20M210.0 100h20M230.0 80h20M230.0 100h20M250.0 80v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="200.0" y="51.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="200.0" y="91.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<rect x="170.0" y="20" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="220.0" y="138.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2. pose L</text>
+<rect x="310.0" y="20" width="100" height="100" fill="#fff"/>
+<line x1="310.0" y1="20" x2="310.0" y2="120" stroke="#e7e4de"/>
+<line x1="330.0" y1="20" x2="330.0" y2="120" stroke="#e7e4de"/>
+<line x1="350.0" y1="20" x2="350.0" y2="120" stroke="#e7e4de"/>
+<line x1="370.0" y1="20" x2="370.0" y2="120" stroke="#e7e4de"/>
+<line x1="390.0" y1="20" x2="390.0" y2="120" stroke="#e7e4de"/>
+<line x1="410.0" y1="20" x2="410.0" y2="120" stroke="#e7e4de"/>
+<line x1="310.0" y1="20" x2="410.0" y2="20" stroke="#e7e4de"/>
+<line x1="310.0" y1="40" x2="410.0" y2="40" stroke="#e7e4de"/>
+<line x1="310.0" y1="60" x2="410.0" y2="60" stroke="#e7e4de"/>
+<line x1="310.0" y1="80" x2="410.0" y2="80" stroke="#e7e4de"/>
+<line x1="310.0" y1="100" x2="410.0" y2="100" stroke="#e7e4de"/>
+<line x1="310.0" y1="120" x2="410.0" y2="120" stroke="#e7e4de"/>
+<rect x="310.0" y="20" width="20" height="20" fill="#fe4f75"/>
+<rect x="310.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="330.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="330.0" y="60" width="20" height="20" fill="#fe4f75"/>
+<rect x="350.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="310.0" y="60" width="20" height="20" fill="#fb6c2b"/>
+<rect x="310.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="330.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="350.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="370.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="310.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="330.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="350.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="370.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="390.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<path d="M310.0 20h20M310.0 20v20M330.0 20v20M310.0 60h20M310.0 40v20M330.0 40h20M330.0 80h20M330.0 60v20M350.0 60v20M350.0 40h20M350.0 60h20M370.0 40v20M310.0 60h20M310.0 60v20M330.0 60v20M310.0 100h20M310.0 80v20M330.0 80h20M330.0 100h20M350.0 80h20M350.0 100h20M370.0 80h20M370.0 100h20M390.0 80v20M310.0 100h20M310.0 120h20M310.0 100v20M330.0 100h20M330.0 120h20M350.0 100h20M350.0 120h20M370.0 100h20M370.0 120h20M390.0 100h20M390.0 120h20M410.0 100v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="340.0" y="51.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="340.0" y="91.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="360.0" y="111.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<rect x="310.0" y="20" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="360.0" y="138.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3. pose I</text>
+<rect x="450.0" y="20" width="100" height="100" fill="#fff"/>
+<line x1="450.0" y1="20" x2="450.0" y2="120" stroke="#e7e4de"/>
+<line x1="470.0" y1="20" x2="470.0" y2="120" stroke="#e7e4de"/>
+<line x1="490.0" y1="20" x2="490.0" y2="120" stroke="#e7e4de"/>
+<line x1="510.0" y1="20" x2="510.0" y2="120" stroke="#e7e4de"/>
+<line x1="530.0" y1="20" x2="530.0" y2="120" stroke="#e7e4de"/>
+<line x1="550.0" y1="20" x2="550.0" y2="120" stroke="#e7e4de"/>
+<line x1="450.0" y1="20" x2="550.0" y2="20" stroke="#e7e4de"/>
+<line x1="450.0" y1="40" x2="550.0" y2="40" stroke="#e7e4de"/>
+<line x1="450.0" y1="60" x2="550.0" y2="60" stroke="#e7e4de"/>
+<line x1="450.0" y1="80" x2="550.0" y2="80" stroke="#e7e4de"/>
+<line x1="450.0" y1="100" x2="550.0" y2="100" stroke="#e7e4de"/>
+<line x1="450.0" y1="120" x2="550.0" y2="120" stroke="#e7e4de"/>
+<rect x="450.0" y="20" width="20" height="20" fill="#fe4f75"/>
+<rect x="450.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="470.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="470.0" y="60" width="20" height="20" fill="#fe4f75"/>
+<rect x="490.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="450.0" y="60" width="20" height="20" fill="#fb6c2b"/>
+<rect x="450.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="470.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="490.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="510.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="450.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="470.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="490.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="510.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="530.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="470.0" y="20" width="20" height="20" fill="#79d7d3"/>
+<rect x="490.0" y="20" width="20" height="20" fill="#79d7d3"/>
+<rect x="510.0" y="20" width="20" height="20" fill="#79d7d3"/>
+<rect x="510.0" y="40" width="20" height="20" fill="#79d7d3"/>
+<rect x="530.0" y="40" width="20" height="20" fill="#79d7d3"/>
+<path d="M450.0 20h20M450.0 20v20M470.0 20v20M450.0 60h20M450.0 40v20M470.0 40h20M470.0 80h20M470.0 60v20M490.0 60v20M490.0 40h20M490.0 60h20M510.0 40v20M450.0 60h20M450.0 60v20M470.0 60v20M450.0 100h20M450.0 80v20M470.0 80h20M470.0 100h20M490.0 80h20M490.0 100h20M510.0 80h20M510.0 100h20M530.0 80v20M450.0 100h20M450.0 120h20M450.0 100v20M470.0 100h20M470.0 120h20M490.0 100h20M490.0 120h20M510.0 100h20M510.0 120h20M530.0 100h20M530.0 120h20M550.0 100v20M470.0 20h20M470.0 40h20M470.0 20v20M490.0 20h20M490.0 40h20M510.0 20h20M530.0 20v20M510.0 60h20M510.0 40v20M530.0 40h20M530.0 60h20M550.0 40v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="480.0" y="51.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="480.0" y="91.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="500.0" y="111.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<text x="520.0" y="31.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">N</text>
+
+<rect x="450.0" y="20" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="500.0" y="138.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4. pose N</text>
+<rect x="590.0" y="20" width="100" height="100" fill="#fff"/>
+<line x1="590.0" y1="20" x2="590.0" y2="120" stroke="#e7e4de"/>
+<line x1="610.0" y1="20" x2="610.0" y2="120" stroke="#e7e4de"/>
+<line x1="630.0" y1="20" x2="630.0" y2="120" stroke="#e7e4de"/>
+<line x1="650.0" y1="20" x2="650.0" y2="120" stroke="#e7e4de"/>
+<line x1="670.0" y1="20" x2="670.0" y2="120" stroke="#e7e4de"/>
+<line x1="690.0" y1="20" x2="690.0" y2="120" stroke="#e7e4de"/>
+<line x1="590.0" y1="20" x2="690.0" y2="20" stroke="#e7e4de"/>
+<line x1="590.0" y1="40" x2="690.0" y2="40" stroke="#e7e4de"/>
+<line x1="590.0" y1="60" x2="690.0" y2="60" stroke="#e7e4de"/>
+<line x1="590.0" y1="80" x2="690.0" y2="80" stroke="#e7e4de"/>
+<line x1="590.0" y1="100" x2="690.0" y2="100" stroke="#e7e4de"/>
+<line x1="590.0" y1="120" x2="690.0" y2="120" stroke="#e7e4de"/>
+<rect x="630.0" y="60" width="20" height="20" fill="#c0392b" fill-opacity=".6"/>
+<path d="M636.0 66.0L644.0 74.0M644.0 66.0L636.0 74.0" stroke="#fff" stroke-width="2"/>
+<rect x="650.0" y="60" width="20" height="20" fill="#c0392b" fill-opacity=".6"/>
+<path d="M656.0 66.0L664.0 74.0M664.0 66.0L656.0 74.0" stroke="#fff" stroke-width="2"/>
+<rect x="670.0" y="60" width="20" height="20" fill="#c0392b" fill-opacity=".6"/>
+<path d="M676.0 66.0L684.0 74.0M684.0 66.0L676.0 74.0" stroke="#fff" stroke-width="2"/>
+<rect x="670.0" y="80" width="20" height="20" fill="#c0392b" fill-opacity=".6"/>
+<path d="M676.0 86.0L684.0 94.0M684.0 86.0L676.0 94.0" stroke="#fff" stroke-width="2"/>
+<rect x="590.0" y="20" width="20" height="20" fill="#fe4f75"/>
+<rect x="590.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="610.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="610.0" y="60" width="20" height="20" fill="#fe4f75"/>
+<rect x="630.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="590.0" y="60" width="20" height="20" fill="#fb6c2b"/>
+<rect x="590.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="610.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="630.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="650.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="590.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="610.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="630.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="650.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="670.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="610.0" y="20" width="20" height="20" fill="#79d7d3"/>
+<rect x="630.0" y="20" width="20" height="20" fill="#79d7d3"/>
+<rect x="650.0" y="20" width="20" height="20" fill="#79d7d3"/>
+<rect x="650.0" y="40" width="20" height="20" fill="#79d7d3"/>
+<rect x="670.0" y="40" width="20" height="20" fill="#79d7d3"/>
+<path d="M590.0 20h20M590.0 20v20M610.0 20v20M590.0 60h20M590.0 40v20M610.0 40h20M610.0 80h20M610.0 60v20M630.0 60v20M630.0 40h20M630.0 60h20M650.0 40v20M590.0 60h20M590.0 60v20M610.0 60v20M590.0 100h20M590.0 80v20M610.0 80h20M610.0 100h20M630.0 80h20M630.0 100h20M650.0 80h20M650.0 100h20M670.0 80v20M590.0 100h20M590.0 120h20M590.0 100v20M610.0 100h20M610.0 120h20M630.0 100h20M630.0 120h20M650.0 100h20M650.0 120h20M670.0 100h20M670.0 120h20M690.0 100v20M610.0 20h20M610.0 40h20M610.0 20v20M630.0 20h20M630.0 40h20M650.0 20h20M670.0 20v20M650.0 60h20M650.0 40v20M670.0 40h20M670.0 60h20M690.0 40v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="620.0" y="51.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="620.0" y="91.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="640.0" y="111.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<text x="660.0" y="31.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">N</text>
+
+<rect x="590.0" y="20" width="100" height="100" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="640.0" y="138.0" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5. élagage</text>
+<rect x="730.0" y="20" width="100" height="100" fill="#fff"/>
+<line x1="730.0" y1="20" x2="730.0" y2="120" stroke="#e7e4de"/>
+<line x1="750.0" y1="20" x2="750.0" y2="120" stroke="#e7e4de"/>
+<line x1="770.0" y1="20" x2="770.0" y2="120" stroke="#e7e4de"/>
+<line x1="790.0" y1="20" x2="790.0" y2="120" stroke="#e7e4de"/>
+<line x1="810.0" y1="20" x2="810.0" y2="120" stroke="#e7e4de"/>
+<line x1="830.0" y1="20" x2="830.0" y2="120" stroke="#e7e4de"/>
+<line x1="730.0" y1="20" x2="830.0" y2="20" stroke="#e7e4de"/>
+<line x1="730.0" y1="40" x2="830.0" y2="40" stroke="#e7e4de"/>
+<line x1="730.0" y1="60" x2="830.0" y2="60" stroke="#e7e4de"/>
+<line x1="730.0" y1="80" x2="830.0" y2="80" stroke="#e7e4de"/>
+<line x1="730.0" y1="100" x2="830.0" y2="100" stroke="#e7e4de"/>
+<line x1="730.0" y1="120" x2="830.0" y2="120" stroke="#e7e4de"/>
+<rect x="730.0" y="20" width="20" height="20" fill="#fe4f75"/>
+<rect x="730.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="750.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="750.0" y="60" width="20" height="20" fill="#fe4f75"/>
+<rect x="770.0" y="40" width="20" height="20" fill="#fe4f75"/>
+<rect x="730.0" y="60" width="20" height="20" fill="#fb6c2b"/>
+<rect x="730.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="750.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="770.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="790.0" y="80" width="20" height="20" fill="#fb6c2b"/>
+<rect x="730.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="750.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="770.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="790.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<rect x="810.0" y="100" width="20" height="20" fill="#4b9bcf"/>
+<path d="M730.0 20h20M730.0 20v20M750.0 20v20M730.0 60h20M730.0 40v20M750.0 40h20M750.0 80h20M750.0 60v20M770.0 60v20M770.0 40h20M770.0 60h20M790.0 40v20M730.0 60h20M730.0 60v20M750.0 60v20M730.0 100h20M730.0 80v20M750.0 80h20M750.0 100h20M770.0 80h20M770.0 100h20M790.0 80h20M790.0 100h20M810.0 80v20M730.0 100h20M730.0 120h20M730.0 100v20M750.0 100h20M750.0 120h20M770.0 100h20M770.0 120h20M790.0 100h20M790.0 120h20M810.0 100h20M810.0 120h20M830.0 100v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="760.0" y="51.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="760.0" y="91.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="780.0" y="111.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<rect x="730.0" y="20" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="780.0" y="138.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6. retrait N</text>
+<rect x="30.0" y="180" width="100" height="100" fill="#fff"/>
+<line x1="30.0" y1="180" x2="30.0" y2="280" stroke="#e7e4de"/>
+<line x1="50.0" y1="180" x2="50.0" y2="280" stroke="#e7e4de"/>
+<line x1="70.0" y1="180" x2="70.0" y2="280" stroke="#e7e4de"/>
+<line x1="90.0" y1="180" x2="90.0" y2="280" stroke="#e7e4de"/>
+<line x1="110.0" y1="180" x2="110.0" y2="280" stroke="#e7e4de"/>
+<line x1="130.0" y1="180" x2="130.0" y2="280" stroke="#e7e4de"/>
+<line x1="30.0" y1="180" x2="130.0" y2="180" stroke="#e7e4de"/>
+<line x1="30.0" y1="200" x2="130.0" y2="200" stroke="#e7e4de"/>
+<line x1="30.0" y1="220" x2="130.0" y2="220" stroke="#e7e4de"/>
+<line x1="30.0" y1="240" x2="130.0" y2="240" stroke="#e7e4de"/>
+<line x1="30.0" y1="260" x2="130.0" y2="260" stroke="#e7e4de"/>
+<line x1="30.0" y1="280" x2="130.0" y2="280" stroke="#e7e4de"/>
+<rect x="30.0" y="180" width="20" height="20" fill="#fe4f75"/>
+<rect x="30.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="50.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="50.0" y="220" width="20" height="20" fill="#fe4f75"/>
+<rect x="70.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="30.0" y="220" width="20" height="20" fill="#fb6c2b"/>
+<rect x="30.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="50.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="70.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="90.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="30.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="50.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="70.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="90.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="110.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="50.0" y="180" width="20" height="20" fill="#fcc1b6"/>
+<rect x="70.0" y="180" width="20" height="20" fill="#fcc1b6"/>
+<rect x="90.0" y="180" width="20" height="20" fill="#fcc1b6"/>
+<rect x="90.0" y="200" width="20" height="20" fill="#fcc1b6"/>
+<rect x="90.0" y="220" width="20" height="20" fill="#fcc1b6"/>
+<path d="M30.0 180h20M30.0 180v20M50.0 180v20M30.0 220h20M30.0 200v20M50.0 200h20M50.0 240h20M50.0 220v20M70.0 220v20M70.0 200h20M70.0 220h20M90.0 200v20M30.0 220h20M30.0 220v20M50.0 220v20M30.0 260h20M30.0 240v20M50.0 240h20M50.0 260h20M70.0 240h20M70.0 260h20M90.0 240h20M90.0 260h20M110.0 240v20M30.0 260h20M30.0 280h20M30.0 260v20M50.0 260h20M50.0 280h20M70.0 260h20M70.0 280h20M90.0 260h20M90.0 280h20M110.0 260h20M110.0 280h20M130.0 260v20M50.0 180h20M50.0 200h20M50.0 180v20M70.0 180h20M70.0 200h20M90.0 180h20M110.0 180v20M90.0 200v20M110.0 200v20M90.0 240h20M90.0 220v20M110.0 220v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="60.0" y="211.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="60.0" y="251.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="80.0" y="271.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<text x="80.0" y="191.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">V</text>
+
+<rect x="30.0" y="180" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="80.0" y="298.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7. pose V</text>
+<rect x="170.0" y="180" width="100" height="100" fill="#fff"/>
+<line x1="170.0" y1="180" x2="170.0" y2="280" stroke="#e7e4de"/>
+<line x1="190.0" y1="180" x2="190.0" y2="280" stroke="#e7e4de"/>
+<line x1="210.0" y1="180" x2="210.0" y2="280" stroke="#e7e4de"/>
+<line x1="230.0" y1="180" x2="230.0" y2="280" stroke="#e7e4de"/>
+<line x1="250.0" y1="180" x2="250.0" y2="280" stroke="#e7e4de"/>
+<line x1="270.0" y1="180" x2="270.0" y2="280" stroke="#e7e4de"/>
+<line x1="170.0" y1="180" x2="270.0" y2="180" stroke="#e7e4de"/>
+<line x1="170.0" y1="200" x2="270.0" y2="200" stroke="#e7e4de"/>
+<line x1="170.0" y1="220" x2="270.0" y2="220" stroke="#e7e4de"/>
+<line x1="170.0" y1="240" x2="270.0" y2="240" stroke="#e7e4de"/>
+<line x1="170.0" y1="260" x2="270.0" y2="260" stroke="#e7e4de"/>
+<line x1="170.0" y1="280" x2="270.0" y2="280" stroke="#e7e4de"/>
+<rect x="210.0" y="220" width="20" height="20" fill="#c0392b" fill-opacity=".6"/>
+<path d="M216.0 226.0L224.0 234.0M224.0 226.0L216.0 234.0" stroke="#fff" stroke-width="2"/>
+<rect x="170.0" y="180" width="20" height="20" fill="#fe4f75"/>
+<rect x="170.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="190.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="190.0" y="220" width="20" height="20" fill="#fe4f75"/>
+<rect x="210.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="170.0" y="220" width="20" height="20" fill="#fb6c2b"/>
+<rect x="170.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="190.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="210.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="230.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="170.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="190.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="210.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="230.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="250.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="190.0" y="180" width="20" height="20" fill="#fcc1b6"/>
+<rect x="210.0" y="180" width="20" height="20" fill="#fcc1b6"/>
+<rect x="230.0" y="180" width="20" height="20" fill="#fcc1b6"/>
+<rect x="230.0" y="200" width="20" height="20" fill="#fcc1b6"/>
+<rect x="230.0" y="220" width="20" height="20" fill="#fcc1b6"/>
+<path d="M170.0 180h20M170.0 180v20M190.0 180v20M170.0 220h20M170.0 200v20M190.0 200h20M190.0 240h20M190.0 220v20M210.0 220v20M210.0 200h20M210.0 220h20M230.0 200v20M170.0 220h20M170.0 220v20M190.0 220v20M170.0 260h20M170.0 240v20M190.0 240h20M190.0 260h20M210.0 240h20M210.0 260h20M230.0 240h20M230.0 260h20M250.0 240v20M170.0 260h20M170.0 280h20M170.0 260v20M190.0 260h20M190.0 280h20M210.0 260h20M210.0 280h20M230.0 260h20M230.0 280h20M250.0 260h20M250.0 280h20M270.0 260v20M190.0 180h20M190.0 200h20M190.0 180v20M210.0 180h20M210.0 200h20M230.0 180h20M250.0 180v20M230.0 200v20M250.0 200v20M230.0 240h20M230.0 220v20M250.0 220v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="200.0" y="211.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="200.0" y="251.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="220.0" y="271.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<text x="220.0" y="191.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">V</text>
+
+<rect x="170.0" y="180" width="100" height="100" fill="none" stroke="#c0392b" stroke-width="3"/>
+<text x="220.0" y="298.0" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8. élagage</text>
+<rect x="310.0" y="180" width="100" height="100" fill="#fff"/>
+<line x1="310.0" y1="180" x2="310.0" y2="280" stroke="#e7e4de"/>
+<line x1="330.0" y1="180" x2="330.0" y2="280" stroke="#e7e4de"/>
+<line x1="350.0" y1="180" x2="350.0" y2="280" stroke="#e7e4de"/>
+<line x1="370.0" y1="180" x2="370.0" y2="280" stroke="#e7e4de"/>
+<line x1="390.0" y1="180" x2="390.0" y2="280" stroke="#e7e4de"/>
+<line x1="410.0" y1="180" x2="410.0" y2="280" stroke="#e7e4de"/>
+<line x1="310.0" y1="180" x2="410.0" y2="180" stroke="#e7e4de"/>
+<line x1="310.0" y1="200" x2="410.0" y2="200" stroke="#e7e4de"/>
+<line x1="310.0" y1="220" x2="410.0" y2="220" stroke="#e7e4de"/>
+<line x1="310.0" y1="240" x2="410.0" y2="240" stroke="#e7e4de"/>
+<line x1="310.0" y1="260" x2="410.0" y2="260" stroke="#e7e4de"/>
+<line x1="310.0" y1="280" x2="410.0" y2="280" stroke="#e7e4de"/>
+<rect x="310.0" y="180" width="20" height="20" fill="#fe4f75"/>
+<rect x="310.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="330.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="330.0" y="220" width="20" height="20" fill="#fe4f75"/>
+<rect x="350.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="310.0" y="220" width="20" height="20" fill="#fb6c2b"/>
+<rect x="310.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="330.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="350.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="370.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="310.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="330.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="350.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="370.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="390.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<path d="M310.0 180h20M310.0 180v20M330.0 180v20M310.0 220h20M310.0 200v20M330.0 200h20M330.0 240h20M330.0 220v20M350.0 220v20M350.0 200h20M350.0 220h20M370.0 200v20M310.0 220h20M310.0 220v20M330.0 220v20M310.0 260h20M310.0 240v20M330.0 240h20M330.0 260h20M350.0 240h20M350.0 260h20M370.0 240h20M370.0 260h20M390.0 240v20M310.0 260h20M310.0 280h20M310.0 260v20M330.0 260h20M330.0 280h20M350.0 260h20M350.0 280h20M370.0 260h20M370.0 280h20M390.0 260h20M390.0 280h20M410.0 260v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="340.0" y="211.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="340.0" y="251.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="360.0" y="271.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<rect x="310.0" y="180" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="360.0" y="298.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9. retrait V</text>
+<rect x="450.0" y="180" width="100" height="100" fill="#fff"/>
+<line x1="450.0" y1="180" x2="450.0" y2="280" stroke="#e7e4de"/>
+<line x1="470.0" y1="180" x2="470.0" y2="280" stroke="#e7e4de"/>
+<line x1="490.0" y1="180" x2="490.0" y2="280" stroke="#e7e4de"/>
+<line x1="510.0" y1="180" x2="510.0" y2="280" stroke="#e7e4de"/>
+<line x1="530.0" y1="180" x2="530.0" y2="280" stroke="#e7e4de"/>
+<line x1="550.0" y1="180" x2="550.0" y2="280" stroke="#e7e4de"/>
+<line x1="450.0" y1="180" x2="550.0" y2="180" stroke="#e7e4de"/>
+<line x1="450.0" y1="200" x2="550.0" y2="200" stroke="#e7e4de"/>
+<line x1="450.0" y1="220" x2="550.0" y2="220" stroke="#e7e4de"/>
+<line x1="450.0" y1="240" x2="550.0" y2="240" stroke="#e7e4de"/>
+<line x1="450.0" y1="260" x2="550.0" y2="260" stroke="#e7e4de"/>
+<line x1="450.0" y1="280" x2="550.0" y2="280" stroke="#e7e4de"/>
+<rect x="450.0" y="180" width="20" height="20" fill="#fe4f75"/>
+<rect x="450.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="470.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="470.0" y="220" width="20" height="20" fill="#fe4f75"/>
+<rect x="490.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="450.0" y="220" width="20" height="20" fill="#fb6c2b"/>
+<rect x="450.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="470.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="490.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="510.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="450.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="470.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="490.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="510.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="530.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="470.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="490.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="510.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="510.0" y="200" width="20" height="20" fill="#f07bfb"/>
+<rect x="530.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<path d="M450.0 180h20M450.0 180v20M470.0 180v20M450.0 220h20M450.0 200v20M470.0 200h20M470.0 240h20M470.0 220v20M490.0 220v20M490.0 200h20M490.0 220h20M510.0 200v20M450.0 220h20M450.0 220v20M470.0 220v20M450.0 260h20M450.0 240v20M470.0 240h20M470.0 260h20M490.0 240h20M490.0 260h20M510.0 240h20M510.0 260h20M530.0 240v20M450.0 260h20M450.0 280h20M450.0 260v20M470.0 260h20M470.0 280h20M490.0 260h20M490.0 280h20M510.0 260h20M510.0 280h20M530.0 260h20M530.0 280h20M550.0 260v20M470.0 180h20M470.0 200h20M470.0 180v20M490.0 180h20M490.0 200h20M510.0 180h20M510.0 220h20M510.0 200v20M530.0 200v20M530.0 180h20M530.0 200h20M550.0 180v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="480.0" y="211.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="480.0" y="251.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="500.0" y="271.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<text x="520.0" y="191.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">Y</text>
+
+<rect x="450.0" y="180" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="500.0" y="298.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10. pose Y</text>
+<rect x="590.0" y="180" width="100" height="100" fill="#fff"/>
+<line x1="590.0" y1="180" x2="590.0" y2="280" stroke="#e7e4de"/>
+<line x1="610.0" y1="180" x2="610.0" y2="280" stroke="#e7e4de"/>
+<line x1="630.0" y1="180" x2="630.0" y2="280" stroke="#e7e4de"/>
+<line x1="650.0" y1="180" x2="650.0" y2="280" stroke="#e7e4de"/>
+<line x1="670.0" y1="180" x2="670.0" y2="280" stroke="#e7e4de"/>
+<line x1="690.0" y1="180" x2="690.0" y2="280" stroke="#e7e4de"/>
+<line x1="590.0" y1="180" x2="690.0" y2="180" stroke="#e7e4de"/>
+<line x1="590.0" y1="200" x2="690.0" y2="200" stroke="#e7e4de"/>
+<line x1="590.0" y1="220" x2="690.0" y2="220" stroke="#e7e4de"/>
+<line x1="590.0" y1="240" x2="690.0" y2="240" stroke="#e7e4de"/>
+<line x1="590.0" y1="260" x2="690.0" y2="260" stroke="#e7e4de"/>
+<line x1="590.0" y1="280" x2="690.0" y2="280" stroke="#e7e4de"/>
+<rect x="590.0" y="180" width="20" height="20" fill="#fe4f75"/>
+<rect x="590.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="610.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="610.0" y="220" width="20" height="20" fill="#fe4f75"/>
+<rect x="630.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="590.0" y="220" width="20" height="20" fill="#fb6c2b"/>
+<rect x="590.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="610.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="630.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="650.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="590.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="610.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="630.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="650.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="670.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="610.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="630.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="650.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="650.0" y="200" width="20" height="20" fill="#f07bfb"/>
+<rect x="670.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="630.0" y="220" width="20" height="20" fill="#f2bb3b"/>
+<rect x="650.0" y="220" width="20" height="20" fill="#f2bb3b"/>
+<rect x="670.0" y="200" width="20" height="20" fill="#f2bb3b"/>
+<rect x="670.0" y="220" width="20" height="20" fill="#f2bb3b"/>
+<rect x="670.0" y="240" width="20" height="20" fill="#f2bb3b"/>
+<path d="M590.0 180h20M590.0 180v20M610.0 180v20M590.0 220h20M590.0 200v20M610.0 200h20M610.0 240h20M610.0 220v20M630.0 220v20M630.0 200h20M630.0 220h20M650.0 200v20M590.0 220h20M590.0 220v20M610.0 220v20M590.0 260h20M590.0 240v20M610.0 240h20M610.0 260h20M630.0 240h20M630.0 260h20M650.0 240h20M650.0 260h20M670.0 240v20M590.0 260h20M590.0 280h20M590.0 260v20M610.0 260h20M610.0 280h20M630.0 260h20M630.0 280h20M650.0 260h20M650.0 280h20M670.0 260h20M670.0 280h20M690.0 260v20M610.0 180h20M610.0 200h20M610.0 180v20M630.0 180h20M630.0 200h20M650.0 180h20M650.0 220h20M650.0 200v20M670.0 200v20M670.0 180h20M670.0 200h20M690.0 180v20M630.0 220h20M630.0 240h20M630.0 220v20M650.0 220h20M650.0 240h20M670.0 200h20M670.0 200v20M690.0 200v20M690.0 220v20M670.0 260h20M670.0 240v20M690.0 240v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="620.0" y="211.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="620.0" y="251.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="640.0" y="271.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<text x="660.0" y="191.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">Y</text>
+
+<text x="660.0" y="231.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">T</text>
+
+<rect x="590.0" y="180" width="100" height="100" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="640.0" y="298.0" font-size="12" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">11. pose T</text>
+<rect x="730.0" y="180" width="100" height="100" fill="#fff"/>
+<line x1="730.0" y1="180" x2="730.0" y2="280" stroke="#e7e4de"/>
+<line x1="750.0" y1="180" x2="750.0" y2="280" stroke="#e7e4de"/>
+<line x1="770.0" y1="180" x2="770.0" y2="280" stroke="#e7e4de"/>
+<line x1="790.0" y1="180" x2="790.0" y2="280" stroke="#e7e4de"/>
+<line x1="810.0" y1="180" x2="810.0" y2="280" stroke="#e7e4de"/>
+<line x1="830.0" y1="180" x2="830.0" y2="280" stroke="#e7e4de"/>
+<line x1="730.0" y1="180" x2="830.0" y2="180" stroke="#e7e4de"/>
+<line x1="730.0" y1="200" x2="830.0" y2="200" stroke="#e7e4de"/>
+<line x1="730.0" y1="220" x2="830.0" y2="220" stroke="#e7e4de"/>
+<line x1="730.0" y1="240" x2="830.0" y2="240" stroke="#e7e4de"/>
+<line x1="730.0" y1="260" x2="830.0" y2="260" stroke="#e7e4de"/>
+<line x1="730.0" y1="280" x2="830.0" y2="280" stroke="#e7e4de"/>
+<rect x="730.0" y="180" width="20" height="20" fill="#fe4f75"/>
+<rect x="730.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="750.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="750.0" y="220" width="20" height="20" fill="#fe4f75"/>
+<rect x="770.0" y="200" width="20" height="20" fill="#fe4f75"/>
+<rect x="730.0" y="220" width="20" height="20" fill="#fb6c2b"/>
+<rect x="730.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="750.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="770.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="790.0" y="240" width="20" height="20" fill="#fb6c2b"/>
+<rect x="730.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="750.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="770.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="790.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="810.0" y="260" width="20" height="20" fill="#4b9bcf"/>
+<rect x="750.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="770.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="790.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="790.0" y="200" width="20" height="20" fill="#f07bfb"/>
+<rect x="810.0" y="180" width="20" height="20" fill="#f07bfb"/>
+<rect x="770.0" y="220" width="20" height="20" fill="#f2bb3b"/>
+<rect x="790.0" y="220" width="20" height="20" fill="#f2bb3b"/>
+<rect x="810.0" y="200" width="20" height="20" fill="#f2bb3b"/>
+<rect x="810.0" y="220" width="20" height="20" fill="#f2bb3b"/>
+<rect x="810.0" y="240" width="20" height="20" fill="#f2bb3b"/>
+<path d="M730.0 180h20M730.0 180v20M750.0 180v20M730.0 220h20M730.0 200v20M750.0 200h20M750.0 240h20M750.0 220v20M770.0 220v20M770.0 200h20M770.0 220h20M790.0 200v20M730.0 220h20M730.0 220v20M750.0 220v20M730.0 260h20M730.0 240v20M750.0 240h20M750.0 260h20M770.0 240h20M770.0 260h20M790.0 240h20M790.0 260h20M810.0 240v20M730.0 260h20M730.0 280h20M730.0 260v20M750.0 260h20M750.0 280h20M770.0 260h20M770.0 280h20M790.0 260h20M790.0 280h20M810.0 260h20M810.0 280h20M830.0 260v20M750.0 180h20M750.0 200h20M750.0 180v20M770.0 180h20M770.0 200h20M790.0 180h20M790.0 220h20M790.0 200v20M810.0 200v20M810.0 180h20M810.0 200h20M830.0 180v20M770.0 220h20M770.0 240h20M770.0 220v20M790.0 220h20M790.0 240h20M810.0 200h20M810.0 200v20M830.0 200v20M830.0 220v20M810.0 260h20M810.0 240v20M830.0 240v20" stroke="#2b2b2b" stroke-width="2" fill="none"/>
+<text x="760.0" y="211.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">F</text>
+
+<text x="760.0" y="251.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">L</text>
+
+<text x="780.0" y="271.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">I</text>
+
+<text x="800.0" y="191.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">Y</text>
+
+<text x="800.0" y="231.0" font-size="9" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">T</text>
+
+<rect x="730.0" y="180" width="100" height="100" fill="none" stroke="#2e8b57" stroke-width="3"/>
+<text x="780.0" y="298.0" font-size="12" fill="#2e8b57" text-anchor="middle" font-weight="normal" dominant-baseline="middle">12. solution</text>
+</svg>

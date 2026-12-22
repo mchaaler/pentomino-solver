@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="558" viewBox="0 0 700 558" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(0,0,0,.28)" stroke-width="1.6"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="140.0" y="18.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600" dominant-baseline="middle">Toutes les solutions du plateau 5×12 (échelle log)</text>
+<rect x="140" y="30" width="10" height="10" rx="2" fill="#257de0"/><text x="154.0" y="35.5" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">python</text>
+<rect x="210" y="30" width="10" height="10" rx="2" fill="#f47230"/><text x="224.0" y="35.5" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">numba</text>
+<rect x="280" y="30" width="10" height="10" rx="2" fill="#00b894"/><text x="294.0" y="35.5" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">rust</text>
+<rect x="350" y="30" width="10" height="10" rx="2" fill="#8e5bd6"/><text x="364.0" y="35.5" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">clingo</text>
+<rect x="420" y="30" width="10" height="10" rx="2" fill="#d63384"/><text x="434.0" y="35.5" font-size="11" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">ortools</text>
+<line x1="140.0" y1="46" x2="140.0" y2="524" stroke="#e7e4de"/><text x="140.0" y="536.0" font-size="10" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10 ms</text>
+<line x1="236.0" y1="46" x2="236.0" y2="524" stroke="#e7e4de"/><text x="236.0" y="536.0" font-size="10" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">100 ms</text>
+<line x1="332.0" y1="46" x2="332.0" y2="524" stroke="#e7e4de"/><text x="332.0" y="536.0" font-size="10" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1 s</text>
+<line x1="428.0" y1="46" x2="428.0" y2="524" stroke="#e7e4de"/><text x="428.0" y="536.0" font-size="10" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10 s</text>
+<line x1="524.0" y1="46" x2="524.0" y2="524" stroke="#e7e4de"/><text x="524.0" y="536.0" font-size="10" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">100 s</text>
+<line x1="620.0" y1="46" x2="620.0" y2="524" stroke="#e7e4de"/><text x="620.0" y="536.0" font-size="10" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1000 s</text>
+<text x="132.0" y="59.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">rust-memo</text>
+<rect x="140" y="50" width="96.3" height="18" rx="3" fill="#00b894"><title>rust-memo : 0.101 s</title></rect><text x="242.3" y="59.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">100.7 ms</text>
+<text x="132.0" y="85.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">numba-memo</text>
+<rect x="140" y="76" width="116.8" height="18" rx="3" fill="#f47230"><title>numba-memo : 0.165 s</title></rect><text x="262.8" y="85.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">164.9 ms</text>
+<text x="132.0" y="111.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">numba-bitmask-prune</text>
+<rect x="140" y="102" width="163.4" height="18" rx="3" fill="#f47230"><title>numba-bitmask-prune : 0.503 s</title></rect><text x="309.4" y="111.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">503.2 ms</text>
+<text x="132.0" y="137.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">rust-bitmask-prune</text>
+<rect x="140" y="128" width="163.5" height="18" rx="3" fill="#00b894"><title>rust-bitmask-prune : 0.504 s</title></rect><text x="309.5" y="137.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">504.4 ms</text>
+<text x="132.0" y="163.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">numba-bitmask</text>
+<rect x="140" y="154" width="178.1" height="18" rx="3" fill="#f47230"><title>numba-bitmask : 0.717 s</title></rect><text x="324.1" y="163.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">716.6 ms</text>
+<text x="132.0" y="189.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">rust-bitmask</text>
+<rect x="140" y="180" width="178.3" height="18" rx="3" fill="#00b894"><title>rust-bitmask : 0.720 s</title></rect><text x="324.3" y="189.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">719.8 ms</text>
+<text x="132.0" y="215.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">memo</text>
+<rect x="140" y="206" width="231.7" height="18" rx="3" fill="#257de0"><title>memo : 2.589 s</title></rect><text x="377.7" y="215.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">2.59 s</text>
+<text x="132.0" y="241.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">numba-dlx</text>
+<rect x="140" y="232" width="250.8" height="18" rx="3" fill="#f47230"><title>numba-dlx : 4.101 s</title></rect><text x="396.8" y="241.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">4.10 s</text>
+<text x="132.0" y="267.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">rust-dlx</text>
+<rect x="140" y="258" width="256.8" height="18" rx="3" fill="#00b894"><title>rust-dlx : 4.734 s</title></rect><text x="402.8" y="267.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">4.73 s</text>
+<text x="132.0" y="293.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">rust-bitmask-mrv</text>
+<rect x="140" y="284" width="266.8" height="18" rx="3" fill="#00b894"><title>rust-bitmask-mrv : 6.007 s</title></rect><text x="412.8" y="293.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">6.01 s</text>
+<text x="132.0" y="319.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">numba-bitmask-mrv</text>
+<rect x="140" y="310" width="272.1" height="18" rx="3" fill="#f47230"><title>numba-bitmask-mrv : 6.831 s</title></rect><text x="418.1" y="319.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">6.83 s</text>
+<text x="132.0" y="345.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">bitmask</text>
+<rect x="140" y="336" width="309.7" height="18" rx="3" fill="#257de0"><title>bitmask : 16.828 s</title></rect><text x="455.7" y="345.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">16.83 s</text>
+<text x="132.0" y="371.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">bitmask-prune</text>
+<rect x="140" y="362" width="319.0" height="18" rx="3" fill="#257de0"><title>bitmask-prune : 21.020 s</title></rect><text x="465.0" y="371.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">21.02 s</text>
+<text x="132.0" y="397.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">cpsat</text>
+<rect x="140" y="388" width="341.1" height="18" rx="3" fill="#d63384"><title>cpsat : 35.702 s</title></rect><text x="487.1" y="397.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">35.70 s</text>
+<text x="132.0" y="423.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">asp</text>
+<rect x="140" y="414" width="359.5" height="18" rx="3" fill="#8e5bd6"><title>asp : 55.551 s</title></rect><text x="505.5" y="423.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">55.55 s</text>
+<text x="132.0" y="449.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">naive</text>
+<rect x="140" y="440" width="380.8" height="18" rx="3" fill="#257de0"><title>naive : 92.661 s</title></rect><text x="526.8" y="449.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">92.66 s</text>
+<text x="132.0" y="475.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">bitmask-mrv</text>
+<rect x="140" y="466" width="410.8" height="18" rx="3" fill="#257de0"><title>bitmask-mrv : 190.048 s</title></rect><text x="556.8" y="475.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">190.05 s</text>
+<text x="132.0" y="501.0" font-size="12" fill="#191919" text-anchor="end" font-weight="normal" dominant-baseline="middle">dlx</text>
+<rect x="140" y="492" width="439.0" height="18" rx="3" fill="#257de0"><title>dlx : 374.194 s</title></rect><text x="585.0" y="501.0" font-size="11" fill="#191919" text-anchor="start" font-weight="normal" dominant-baseline="middle">374.19 s</text>
+</svg>

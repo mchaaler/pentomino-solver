@@ -1,0 +1,22 @@
+# Cartes d'exemple pour tester le format (ce ne sont PAS les cartes officielles du jeu).
+name: Exemple 1
+I I I I I
+. . . . .
+. . . . .
+. . . . .
+. . . . .
+---
+name: Exemple 2
+use: ILNPTUVY
+. . . . . .
+. X . . . .
+X X X . . .
+. X . . . .
+. . . . . .
+---
+name: Exemple 3
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .
+. . . . . . .

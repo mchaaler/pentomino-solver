@@ -1,0 +1,87 @@
+# Documentation site (Zensical). Preview: uvx zensical serve — build: uvx zensical build --clean
+[project]
+site_name = "Pentomino Solver"
+site_description = "Résolution du jeu Katamino avec plusieurs algorithmes comparables (Python, Numba, Rust, clingo, CP-SAT)"
+site_url = "https://mchaaler.github.io/pentomino-solver/"
+repo_url = "https://github.com/mchaaler/pentomino-solver"
+
+nav = [
+  { "Accueil" = "index.md" },
+  { "Installation" = "installation.md" },
+  { "Utilisation" = [
+    { "Interface web" = "utilisation/interface.md" },
+    { "Ligne de commande" = "utilisation/cli.md" },
+    { "Générateur de cartes" = "utilisation/generateur.md" },
+  ] },
+  { "Règles et modélisation" = "modelisation.md" },
+  { "Algorithmes" = [
+    { "Vue d'ensemble" = "algorithmes/index.md" },
+    { "Backtracking naïf" = "algorithmes/naive.md" },
+    { "Masques de bits et élagage" = "algorithmes/bitmask.md" },
+    { "Case la plus contrainte (MRV)" = "algorithmes/mrv.md" },
+    { "Dancing Links (DLX)" = "algorithmes/dlx.md" },
+    { "Mémoïsation : compter sans énumérer" = "algorithmes/memo.md" },
+    { "Answer Set Programming (clingo)" = "algorithmes/asp.md" },
+    { "Programmation par contraintes (CP-SAT)" = "algorithmes/cpsat.md" },
+    { "Noyaux compilés : Numba et Rust" = "algorithmes/compiles.md" },
+    { "Performances" = "algorithmes/performances.md" },
+  ] },
+  { "Ajouter un solveur" = "ajouter-un-solveur.md" },
+  { "Référence" = [
+    { "Format des cartes" = "reference/cartes.md" },
+    { "Format de la trace" = "reference/trace.md" },
+    { "API HTTP" = "reference/api.md" },
+    { "Glossaire" = "reference/glossaire.md" },
+  ] },
+]
+
+[project.theme]
+language = "fr"
+features = [
+  "content.code.copy",
+  "content.tabs.link",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Mode clair"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Mode sombre"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Suivre le système"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.details = {}
+pymdownx.highlight.anchor_linenums = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tasklist.custom_checkbox = true

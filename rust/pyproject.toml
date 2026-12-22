@@ -1,0 +1,15 @@
+[build-system]
+requires = ["maturin>=1.5,<2"]
+build-backend = "maturin"
+
+[project]
+name = "pentomino_rs"
+version = "0.1.0"
+requires-python = ">=3.13"
+
+[tool.maturin]
+module-name = "pentomino_rs"
+
+[tool.uv]
+# Rebuild the extension when the Rust sources change (uv otherwise reuses the cached wheel).
+cache-keys = [{ file = "pyproject.toml" }, { file = "Cargo.toml" }, { file = "Cargo.lock" }, { file = "src/**/*.rs" }]

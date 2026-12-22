@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="915" height="288" viewBox="0 0 915 288" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="rgba(0,0,0,.28)" stroke-width="1.6"/></pattern></defs>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="107.5" y="24.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">m</text>
+<rect x="62.5" y="46" width="90" height="150" fill="#fff"/>
+<rect x="62.5" y="166" width="30" height="30" fill="#d9d6cf"/>
+<rect x="92.5" y="46" width="30" height="30" fill="#d9d6cf"/>
+<rect x="92.5" y="106" width="30" height="30" fill="#d9d6cf"/>
+<line x1="62.5" y1="46" x2="62.5" y2="196" stroke="#e7e4de"/>
+<line x1="92.5" y1="46" x2="92.5" y2="196" stroke="#e7e4de"/>
+<line x1="122.5" y1="46" x2="122.5" y2="196" stroke="#e7e4de"/>
+<line x1="152.5" y1="46" x2="152.5" y2="196" stroke="#e7e4de"/>
+<line x1="62.5" y1="46" x2="152.5" y2="46" stroke="#e7e4de"/>
+<line x1="62.5" y1="76" x2="152.5" y2="76" stroke="#e7e4de"/>
+<line x1="62.5" y1="106" x2="152.5" y2="106" stroke="#e7e4de"/>
+<line x1="62.5" y1="136" x2="152.5" y2="136" stroke="#e7e4de"/>
+<line x1="62.5" y1="166" x2="152.5" y2="166" stroke="#e7e4de"/>
+<line x1="62.5" y1="196" x2="152.5" y2="196" stroke="#e7e4de"/>
+<text x="77.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+
+<text x="77.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+
+<text x="77.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+
+<text x="77.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+
+<text x="77.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+
+<text x="107.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+
+<text x="107.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+
+<text x="107.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+
+<text x="107.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+
+<text x="107.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9</text>
+
+<text x="137.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+
+<text x="137.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">11</text>
+
+<text x="137.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">12</text>
+
+<text x="137.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">13</text>
+
+<text x="137.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">14</text>
+
+<rect x="62.5" y="46" width="90" height="150" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="107.5" y="216.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">cases 4, 5 et 7</text>
+<text x="282.5" y="24.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">m &lt;&lt; 1</text>
+<rect x="237.5" y="46" width="90" height="150" fill="#fff"/>
+<rect x="237.5" y="166" width="30" height="30" fill="#d9d6cf"/>
+<rect x="267.5" y="46" width="30" height="30" fill="#c0392b" fill-opacity=".75"/>
+<rect x="267.5" y="76" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<rect x="267.5" y="106" width="30" height="30" fill="#d9d6cf"/>
+<rect x="267.5" y="136" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<line x1="237.5" y1="46" x2="237.5" y2="196" stroke="#e7e4de"/>
+<line x1="267.5" y1="46" x2="267.5" y2="196" stroke="#e7e4de"/>
+<line x1="297.5" y1="46" x2="297.5" y2="196" stroke="#e7e4de"/>
+<line x1="327.5" y1="46" x2="327.5" y2="196" stroke="#e7e4de"/>
+<line x1="237.5" y1="46" x2="327.5" y2="46" stroke="#e7e4de"/>
+<line x1="237.5" y1="76" x2="327.5" y2="76" stroke="#e7e4de"/>
+<line x1="237.5" y1="106" x2="327.5" y2="106" stroke="#e7e4de"/>
+<line x1="237.5" y1="136" x2="327.5" y2="136" stroke="#e7e4de"/>
+<line x1="237.5" y1="166" x2="327.5" y2="166" stroke="#e7e4de"/>
+<line x1="237.5" y1="196" x2="327.5" y2="196" stroke="#e7e4de"/>
+<text x="252.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+
+<text x="252.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+
+<text x="252.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+
+<text x="252.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+
+<text x="252.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+
+<text x="282.5" y="62.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="600" dominant-baseline="middle">5</text>
+
+<text x="282.5" y="92.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+
+<text x="282.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+
+<text x="282.5" y="152.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+
+<text x="282.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9</text>
+
+<text x="312.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+
+<text x="312.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">11</text>
+
+<text x="312.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">12</text>
+
+<text x="312.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">13</text>
+
+<text x="312.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">14</text>
+
+<rect x="237.5" y="46" width="90" height="150" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="282.5" y="216.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">case b → b + 1 (dessous)</text>
+<text x="282.5" y="233.0" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5 : faux voisin de 4</text>
+<text x="457.5" y="24.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">m >> 1</text>
+<rect x="412.5" y="46" width="90" height="150" fill="#fff"/>
+<rect x="412.5" y="136" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<rect x="412.5" y="166" width="30" height="30" fill="#c0392b" fill-opacity=".75"/>
+<rect x="442.5" y="46" width="30" height="30" fill="#d9d6cf"/>
+<rect x="442.5" y="76" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<rect x="442.5" y="106" width="30" height="30" fill="#d9d6cf"/>
+<line x1="412.5" y1="46" x2="412.5" y2="196" stroke="#e7e4de"/>
+<line x1="442.5" y1="46" x2="442.5" y2="196" stroke="#e7e4de"/>
+<line x1="472.5" y1="46" x2="472.5" y2="196" stroke="#e7e4de"/>
+<line x1="502.5" y1="46" x2="502.5" y2="196" stroke="#e7e4de"/>
+<line x1="412.5" y1="46" x2="502.5" y2="46" stroke="#e7e4de"/>
+<line x1="412.5" y1="76" x2="502.5" y2="76" stroke="#e7e4de"/>
+<line x1="412.5" y1="106" x2="502.5" y2="106" stroke="#e7e4de"/>
+<line x1="412.5" y1="136" x2="502.5" y2="136" stroke="#e7e4de"/>
+<line x1="412.5" y1="166" x2="502.5" y2="166" stroke="#e7e4de"/>
+<line x1="412.5" y1="196" x2="502.5" y2="196" stroke="#e7e4de"/>
+<text x="427.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+
+<text x="427.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+
+<text x="427.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+
+<text x="427.5" y="152.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+
+<text x="427.5" y="182.0" font-size="11" fill="#fff" text-anchor="middle" font-weight="600" dominant-baseline="middle">4</text>
+
+<text x="457.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+
+<text x="457.5" y="92.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+
+<text x="457.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+
+<text x="457.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+
+<text x="457.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9</text>
+
+<text x="487.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+
+<text x="487.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">11</text>
+
+<text x="487.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">12</text>
+
+<text x="487.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">13</text>
+
+<text x="487.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">14</text>
+
+<rect x="412.5" y="46" width="90" height="150" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="457.5" y="216.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">case b → b − 1 (dessus)</text>
+<text x="457.5" y="233.0" font-size="12" fill="#c0392b" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4 : faux voisin de 5</text>
+<text x="632.5" y="24.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">m &lt;&lt; 5</text>
+<rect x="587.5" y="46" width="90" height="150" fill="#fff"/>
+<rect x="587.5" y="166" width="30" height="30" fill="#d9d6cf"/>
+<rect x="617.5" y="46" width="30" height="30" fill="#d9d6cf"/>
+<rect x="617.5" y="106" width="30" height="30" fill="#d9d6cf"/>
+<rect x="617.5" y="166" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<rect x="647.5" y="46" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<rect x="647.5" y="106" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<line x1="587.5" y1="46" x2="587.5" y2="196" stroke="#e7e4de"/>
+<line x1="617.5" y1="46" x2="617.5" y2="196" stroke="#e7e4de"/>
+<line x1="647.5" y1="46" x2="647.5" y2="196" stroke="#e7e4de"/>
+<line x1="677.5" y1="46" x2="677.5" y2="196" stroke="#e7e4de"/>
+<line x1="587.5" y1="46" x2="677.5" y2="46" stroke="#e7e4de"/>
+<line x1="587.5" y1="76" x2="677.5" y2="76" stroke="#e7e4de"/>
+<line x1="587.5" y1="106" x2="677.5" y2="106" stroke="#e7e4de"/>
+<line x1="587.5" y1="136" x2="677.5" y2="136" stroke="#e7e4de"/>
+<line x1="587.5" y1="166" x2="677.5" y2="166" stroke="#e7e4de"/>
+<line x1="587.5" y1="196" x2="677.5" y2="196" stroke="#e7e4de"/>
+<text x="602.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+
+<text x="602.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+
+<text x="602.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+
+<text x="602.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+
+<text x="602.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+
+<text x="632.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+
+<text x="632.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+
+<text x="632.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+
+<text x="632.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+
+<text x="632.5" y="182.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9</text>
+
+<text x="662.5" y="62.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+
+<text x="662.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">11</text>
+
+<text x="662.5" y="122.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">12</text>
+
+<text x="662.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">13</text>
+
+<text x="662.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">14</text>
+
+<rect x="587.5" y="46" width="90" height="150" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="632.5" y="216.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">case b → b + 5</text>
+<text x="632.5" y="233.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">(colonne de droite)</text>
+<text x="807.5" y="24.0" font-size="15" fill="#191919" text-anchor="middle" font-weight="600" dominant-baseline="middle">m >> 5</text>
+<rect x="762.5" y="46" width="90" height="150" fill="#fff"/>
+<rect x="762.5" y="46" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<rect x="762.5" y="106" width="30" height="30" fill="#257de0" fill-opacity=".55"/>
+<rect x="762.5" y="166" width="30" height="30" fill="#d9d6cf"/>
+<rect x="792.5" y="46" width="30" height="30" fill="#d9d6cf"/>
+<rect x="792.5" y="106" width="30" height="30" fill="#d9d6cf"/>
+<line x1="762.5" y1="46" x2="762.5" y2="196" stroke="#e7e4de"/>
+<line x1="792.5" y1="46" x2="792.5" y2="196" stroke="#e7e4de"/>
+<line x1="822.5" y1="46" x2="822.5" y2="196" stroke="#e7e4de"/>
+<line x1="852.5" y1="46" x2="852.5" y2="196" stroke="#e7e4de"/>
+<line x1="762.5" y1="46" x2="852.5" y2="46" stroke="#e7e4de"/>
+<line x1="762.5" y1="76" x2="852.5" y2="76" stroke="#e7e4de"/>
+<line x1="762.5" y1="106" x2="852.5" y2="106" stroke="#e7e4de"/>
+<line x1="762.5" y1="136" x2="852.5" y2="136" stroke="#e7e4de"/>
+<line x1="762.5" y1="166" x2="852.5" y2="166" stroke="#e7e4de"/>
+<line x1="762.5" y1="196" x2="852.5" y2="196" stroke="#e7e4de"/>
+<text x="777.5" y="62.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">0</text>
+
+<text x="777.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+
+<text x="777.5" y="122.0" font-size="11" fill="#191919" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+
+<text x="777.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+
+<text x="777.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+
+<text x="807.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+
+<text x="807.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">6</text>
+
+<text x="807.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">7</text>
+
+<text x="807.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">8</text>
+
+<text x="807.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">9</text>
+
+<text x="837.5" y="62.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">10</text>
+
+<text x="837.5" y="92.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">11</text>
+
+<text x="837.5" y="122.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">12</text>
+
+<text x="837.5" y="152.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">13</text>
+
+<text x="837.5" y="182.0" font-size="11" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">14</text>
+
+<rect x="762.5" y="46" width="90" height="150" fill="none" stroke="#2b2b2b" stroke-width="2"/>
+<text x="807.5" y="216.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">case b → b − 5 (colonne</text>
+<text x="807.5" y="233.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">de gauche) ; 4 disparaît</text>
+<rect x="107.5" y="261" width="14" height="14" fill="#d9d6cf" fill-opacity="1"/><text x="127.5" y="268.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">cases de départ (m)</text>
+<rect x="280.5" y="261" width="14" height="14" fill="#257de0" fill-opacity="0.55"/><text x="300.5" y="268.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">résultat du décalage</text>
+<rect x="460.5" y="261" width="14" height="14" fill="#c0392b" fill-opacity="0.75"/><text x="480.5" y="268.0" font-size="12" fill="#666666" text-anchor="start" font-weight="normal" dominant-baseline="middle">faux voisin, éliminé par not_row0 / not_row4</text>
+</svg>
